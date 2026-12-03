@@ -33,8 +33,12 @@ function crumbLd(locale, trail) {
 
 function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   const canonical = DOMAIN + makeUrl(locale);
-  // Short meta description for HTML tags (Google truncates at ~155-160 chars)
-  const metaDesc = description.length > 155 ? description.slice(0, 152) + '...' : description;
+  const rawDescription = String(description || '').replace(/\\b(undefined|null)\\b/gi, '').replace(/\\s+/g, ' ').trim();
+  const validDescription = rawDescription.length >= 40 && rawDescription.length <= 500;
+  const safeDescription = validDescription ? rawDescription : `${title} — Explore TiktMeta's free TikTok tools and practical guides.`;
+  // Missing or placeholder descriptions must never be indexable.
+  const metaDesc = safeDescription.length > 155 ? safeDescription.slice(0, 152) + '...' : safeDescription;
+  noindex = Boolean(noindex || !validDescription);
   const hreflangs = LOCALES.map(
     (l) => `<link rel="alternate" hreflang="${l.code}" href="${DOMAIN + makeUrl(l.code)}" />`
   ).join('\n    ');
@@ -447,7 +451,8 @@ export function alternativePage(locale, alt) {
     <div class="grid tool-grid">${localizedTools(locale).slice(0, 8).map((t) => `<a class="card tool-card" href="${lp(locale, '/tools/' + t.urlSlug)}"><h3>${esc(t.title)}</h3><span class="go">${ui.common.open} ${icon('arrow-right', 16, 'ico')}</span></a>`).join('')}</div>
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body });
+  const hasUsefulLocalizedContent = Boolean(intro.trim() && sections.length);
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: !hasUsefulLocalizedContent });
 }
 
 export function blogIndex(locale) {
@@ -514,7 +519,7 @@ export function infoPage(locale, page) {
   const navMap = { howto: ui.nav.howto, about: ui.nav.about, contact: ui.nav.contact, faq: ui.nav.faq };
   const bodyKeyMap = { privacy: 'privacy-policy', terms: 'terms-of-service', cookies: 'cookie-policy' };
   const b = c.pageBody[bodyKeyMap[page.key] || page.key] || { intro: '', sections: [] };
-  const intro = fill(b.intro, { site: SITE });
+  const intro = fill(b.intro || b.subtitle || '', { site: SITE });
   const title = navMap[page.key] || page.title;
   const crumb = crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: title, route: `/${page.urlSlug}` }]);
   const base = { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: intro };
