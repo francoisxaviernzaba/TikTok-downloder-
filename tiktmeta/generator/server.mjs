@@ -116,7 +116,8 @@ async function handleApi(req, res, pathname) {
     if (pathname === '/api/health') return json(res, { ok: true, service: 'tiktmeta-api', upstream: KEY ? 'configured' : 'missing' });
     return json(res, { ok: false, error: 'Not found' }, 404);
   } catch (e) {
-    return json(res, { ok: false, error: e.message || 'Upstream error' }, 502);
+    console.error('Provider request failed:', e?.name || 'Error');
+    return json(res, { ok: false, error: 'The service is temporarily unavailable. Please try again.' }, 502);
   }
 }
 
