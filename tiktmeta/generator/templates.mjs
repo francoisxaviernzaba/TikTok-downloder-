@@ -479,8 +479,8 @@ export function blogPost(locale, post) {
     ? `<section class="section"><div class="card cta-callout"><h2>${ui.common.relatedTool || 'Related Tool'}</h2><p>${esc(primaryTool.intro || `Use ${primaryTool.title} for ${post.title.toLowerCase()}.`)}</p><p><a class="dl-btn" href="${primaryToolUrl}">${ui.common.openTool || 'Open ' + primaryTool.title}</a></p></div></section>`
     : '';
   const ld = [
-    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `/blog/${post.urlSlug}` }]),
-    { '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: intro, datePublished: '2026-01-01', dateModified: '2026-11-27', author: { '@type': 'Organization', name: SITE } },
+    crumbLd(locale, [{ name: ui.nav.home, route: '/' }, { name: ui.nav.blog, route: '/blog' }, { name: post.title, route: `${ROOT_LEVEL_BLOG_SLUGS.includes(post.slug) ? '' : '/blog/'}${post.urlSlug}` }]),
+    { '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: intro, author: { '@type': 'Organization', name: SITE } },
   ];
   const body = `
   <div class="crumbs"><a href="${lp(locale, '/')}">${ui.nav.home}</a> / <a href="${lp(locale, '/blog')}">${ui.nav.blog}</a> / ${esc(post.title)}</div>
@@ -499,7 +499,7 @@ export function blogPost(locale, post) {
     ${relatedPagesHtml(post.slug, 'blog', locale, ui)}
   </article>
   ${ctaBox}`;
-  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && !getLocaleContent(lc).blogTitles?.[post.slug]) return null; const s = (c.blogSlugs || {})[post.slug] || SHORT_BLOG_SLUGS[post.slug] || post.slug; return lp(lc, '/blog/' + s); }, jsonLd: ld, body, script: false });
+  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && !getLocaleContent(lc).blogTitles?.[post.slug]) return null; const s = (c.blogSlugs || {})[post.slug] || SHORT_BLOG_SLUGS[post.slug] || post.slug; return lp(lc, (ROOT_LEVEL_BLOG_SLUGS.includes(post.slug) ? '/' : '/blog/') + s); }, jsonLd: ld, body, script: false });
 }
 
 export function infoPage(locale, page) {
