@@ -69,5 +69,7 @@ jobs:
           test -s tiktmeta/frontend/robots.txt
           test -s tiktmeta/frontend/_headers
           test -s tiktmeta/frontend/_redirects
+          test -s tiktmeta/frontend/assets/css/tailwind.css
           grep -q '<urlset' tiktmeta/frontend/sitemap.xml
           grep -q 'max-age=86400' tiktmeta/frontend/_headers
+          node tiktmeta/generator/verify-build.mjs
