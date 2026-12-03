@@ -103,7 +103,6 @@ function buildFeed() {
       <link>${link}</link>
       <guid>${link}</guid>
       <description>${blogFeedDesc(p)}</description>
-      <pubDate>Thu, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>`;
     })
     .join('\n');
