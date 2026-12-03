@@ -395,7 +395,7 @@ export function toolPage(locale, tool) {
   </section>
   ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && !getLocaleContent(lc).toolTitles?.[tool.slug]) return null; const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body, noindex: unsupported });
+  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && lc !== locale && !getLocaleContent(lc).toolTitles?.[tool.slug]) return null; const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body, noindex: unsupported });
 }
 
 // ---- alternative pages (root-level, standalone pages like SSSTik's competitor alternatives) ----
@@ -441,7 +441,7 @@ export function alternativePage(locale, alt) {
   </section>
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
   const hasUsefulLocalizedContent = Boolean(intro.trim() && sections.length);
-  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const item = getLocaleContent(lc).blog?.[alt.slug]; if (!item || typeof item.intro !== 'string' || item.intro.trim().length < 40 || !Array.isArray(item.sections) || !item.sections.length) return null; const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: !hasUsefulLocalizedContent });
+  return shell({ title: h1, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const item = getLocaleContent(lc).blog?.[alt.slug]; if (lc !== locale && (!item || typeof item.intro !== 'string' || item.intro.trim().length < 40 || !Array.isArray(item.sections) || !item.sections.length)) return null; const s = (c.blogSlugs || {})[alt.slug] || SHORT_BLOG_SLUGS[alt.slug] || alt.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, noindex: !hasUsefulLocalizedContent });
 }
 
 export function blogIndex(locale) {
@@ -499,7 +499,7 @@ export function blogPost(locale, post) {
     ${relatedPagesHtml(post.slug, 'blog', locale, ui)}
   </article>
   ${ctaBox}`;
-  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && !getLocaleContent(lc).blogTitles?.[post.slug]) return null; const s = (c.blogSlugs || {})[post.slug] || SHORT_BLOG_SLUGS[post.slug] || post.slug; return lp(lc, (ROOT_LEVEL_BLOG_SLUGS.includes(post.slug) ? '/' : '/blog/') + s); }, jsonLd: ld, body, script: false });
+  return shell({ title: post.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (lc !== DEFAULT_LOCALE && lc !== locale && !getLocaleContent(lc).blogTitles?.[post.slug]) return null; const s = (c.blogSlugs || {})[post.slug] || SHORT_BLOG_SLUGS[post.slug] || post.slug; return lp(lc, (ROOT_LEVEL_BLOG_SLUGS.includes(post.slug) ? '/' : '/blog/') + s); }, jsonLd: ld, body, script: false });
 }
 
 export function infoPage(locale, page) {
@@ -548,7 +548,7 @@ export function infoPage(locale, page) {
   ${b.responsible ? `<section class="section"><div class="card"><p class="muted">${esc(fill(b.responsible, { site: SITE }))}</p></div></section>` : ''}
   ${features ? `<section class="section">${b.featuresTitle ? `<h2>${esc(b.featuresTitle)}</h2>` : ''}<div class="grid grid-3">${features}</div></section>` : ''}
   ${cta}`;
-  return shell({ title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (page.index && lc !== DEFAULT_LOCALE) { const localized = getLocaleContent(lc); const body = localized.pageBody?.[page.slug]; const hasFaq = page.slug === 'faq' && Array.isArray(localized.faqPage) && localized.faqPage.length > 0; const hasCopy = typeof body?.intro === 'string' && body.intro.trim().length >= 40 && Array.isArray(body.sections) && body.sections.length > 0; if (!hasCopy && !hasFaq) return null; } const s = (c.pageSlugs || {})[page.slug] || SHORT_PAGE_SLUGS[page.slug] || page.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, script: false, noindex: !page.index });
+  return shell({ title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); if (page.index && lc !== DEFAULT_LOCALE) { const localized = getLocaleContent(lc); const body = localized.pageBody?.[page.slug]; const hasFaq = page.slug === 'faq' && Array.isArray(localized.faqPage) && localized.faqPage.length > 0; const hasCopy = typeof body?.intro === 'string' && body.intro.trim().length >= 40 && Array.isArray(body.sections) && body.sections.length > 0; if (lc !== locale && !hasCopy && !hasFaq) return null; } const s = (c.pageSlugs || {})[page.slug] || SHORT_PAGE_SLUGS[page.slug] || page.slug; return lp(lc, '/' + s); }, jsonLd: ld, body, script: false, noindex: !page.index });
 }
 
 export function notFound(locale = DEFAULT_LOCALE) {
