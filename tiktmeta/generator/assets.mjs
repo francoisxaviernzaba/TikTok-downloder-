@@ -248,6 +248,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
       if(sc.length)card+='<div class="dl-stats">'+esc(sc.join(' \\u00b7 '))+'</div>';
       card+='</div></div>';
       if(uid){ card+='<div class="dl-opts"><a class="dl-opt" href="https://www.tiktok.com/@'+encodeURIComponent(uid)+'" target="_blank" rel="noopener"><span class="dl-ico">'+DL_ICON+'</span><span class="dl-label">Open profile<small>\\u00b7 @'+esc(uid)+'</small></span></a></div>'; }
+      if(av){ var avatarIndex=model.push({label:'Download profile picture',note:'Original image',cands:[av]})-1; card+='<div class="dl-opts">'+optBtn(model[avatarIndex],avatarIndex)+'</div>'; }
       card+='</div>'; show(card); wireOpts(model); return;
     }
 
