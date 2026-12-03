@@ -2,7 +2,6 @@
 import { TOOL_CATEGORIES, CATEGORIES, CORE_TOOLS, RELATED_GUIDES, BLOG_TO_TOOL_MAP, RELATED_SIBLINGS, ROOT_LEVEL_BLOG_SLUGS, SHORT_SLUGS, SHORT_BLOG_SLUGS, SHORT_PAGE_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
 import { getContent, localizedTools, localizedBlog, localizedPages, fill } from './content.mjs';
-import { MIN_CSS } from './assets.mjs';
 import { headerJS, renderHeader } from './header.mjs';
 import { icon, CATEGORY_ICON } from './icons.mjs';
 import { buildToolJsonLd } from './lib/schema/toolSchema.mjs';
@@ -53,7 +52,7 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://tiktmeta-api.xfrancois786.workers.dev; font-src 'self' https:; base-uri 'self'; form-action 'self';">
   <title>${esc(title)} — ${SITE}</title>
   <meta name="description" content="${esc(metaDesc)}" />
   ${robots}
@@ -76,35 +75,12 @@ function head({ title, description, locale, makeUrl, jsonLd, noindex }) {
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="${SITE} Blog" href="${DOMAIN}/feed.xml" />
-  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com" />
   <link rel="preconnect" href="https://tiktmeta-api.xfrancois786.workers.dev" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              500: '#e11d48',
-              600: '#be123c',
-            },
-          },
-        },
-      },
-    };
-  </script>
   <script>
     (function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}})();
   </script>
-  <style>${MIN_CSS}</style>
-  <style>
-    .comparison-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.95rem}
-    .comparison-table th,.comparison-table td{border:1px solid #333;padding:0.75rem;text-align:left}
-    .comparison-table th{background:#1a1a1a;color:#fff}
-    .comparison-table tr:nth-child(even){background:#141414}
-    .comparison-table td:first-child{font-weight:600}
-  </style>
+  <link rel="stylesheet" href="/assets/css/tailwind.css?v=${ASSET_V}" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=${ASSET_V}" />
   ${ld}
 </head>`;
 }
