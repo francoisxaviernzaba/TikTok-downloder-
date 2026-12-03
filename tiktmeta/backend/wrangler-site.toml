@@ -1,0 +1,14 @@
+name = "tiktmeta"
+compatibility_date = "2026-01-01"
+
+# Static site with redirect worker
+# The downloader calls the API Worker (tiktmeta-api) directly over CORS.
+main = "src/site.js"
+
+[vars]
+API_BASE_URL = "https://tiktmeta-api.xfrancois786.workers.dev"
+
+[assets]
+directory = "../frontend"
+binding = "ASSETS"
+not_found_handling = "404-page"

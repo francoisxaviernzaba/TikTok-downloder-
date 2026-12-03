@@ -1,0 +1,181 @@
+{
+  "tools": {},
+  "blog": {
+    "how-to-download-tiktok-videos": {
+      "h1": "How to Download TikTok Videos",
+      "intro": "Downloading TikTok videos takes a few taps and works on any device — iPhone, Android, PC, Mac, or Chromebook. This guide walks through copying the link, pasting it into the downloader, and saving the original file, plus what you can and cannot download and how to use your copies responsibly.",
+      "sections": [
+        {
+          "h": "Step 1: Copy the TikTok Link",
+          "p": "Open TikTok in the app or in a mobile or desktop browser. Find the video you want, tap the Share arrow, and choose Copy link. Both long links (tiktok.com/@user/video/…) and short ones (vm.tiktok.com, vt.tiktok.com) work the same way. On a computer, you can also copy the address straight from the browser's address bar while the video is open."
+        },
+        {
+          "h": "Step 2: Paste the Link and Search",
+          "p": "Go to the TikTok downloader page, paste the link into the input box, and press Search or Download. The tool reads the public video data TikTok exposes for playback, finds the address of the original file, and presents it back to you. This takes a few seconds and requires no login and no account."
+        },
+        {
+          "h": "Step 3: Download the File",
+          "p": "Tap Download. The file travels directly from TikTok's servers to your device without recompression. You get the video in the quality the creator originally uploaded — typically MP4 with H.264 video, often 1080×1920 vertical for mobile uploads — with no watermark layer and no extra processing."
+        },
+        {
+          "h": "What You Can Download",
+          "p": "Public videos from public accounts can be downloaded, including your own posts and videos shared by others. Short links work the same as regular URLs."
+        },
+        {
+          "h": "What You Cannot Download",
+          "p": "Videos from private accounts, deleted videos, and uploads restricted by age or region cannot be fetched. Those limits come from TikTok itself and are respected by design. If a video is not publicly playable without logging in, there is no public file to download."
+        },
+        {
+          "h": "Use Downloads Responsibly",
+          "p": "A downloaded video still belongs to its creator. Keeping a personal backup, watching offline, or studying a tutorial is generally acceptable. If you plan to republish, edit for a brand, run ads, or monetize anything that uses someone else's video, ask the creator for permission first and credit them when you share. Respect copyright law and TikTok's terms of service."
+        }
+      ],
+      "faqs": [
+        ["Do I need to install an app?", "No. The downloader runs entirely in your browser on iPhone, Android, PC, Mac, and Linux. There is nothing to install and no account to create."],
+        ["Will the video lose quality?", "No, you receive the original upload without recompression, so it matches what the app streams. The only ceiling is the source quality."],
+        ["Can I download private videos?", "No. Private videos have no public file to fetch. If it is your own video, set it public briefly, download, then revert."]
+      ]
+    },
+    "save-tiktok-to-gallery": {
+      "h1": "Save TikTok to Gallery",
+      "intro": "After downloading a TikTok video, where does it go? This guide explains where downloaded files land on each device — Photos and Gallery versus Downloads — and how to move browser files into your camera roll so they are easy to find and play later.",
+      "sections": [
+        {
+          "h": "iPhone: Files app first, then Photos",
+          "p": "On iPhone, Safari saves downloads to the Files app, typically in the Downloads folder (either On My iPhone or iCloud Drive depending on your setting). A progress arrow appears by the address bar while the file saves. To move the video into your camera roll, open Files, long-press the video, tap Share, then choose Save Video. iOS will ask for Photos access the first time; after that, the video appears in your camera roll like any other video."
+        },
+        {
+          "h": "Android: Downloads then Gallery",
+          "p": "On Android, downloads land in internal storage's Downloads folder. Open the Files or My Files app, go to Downloads, and tap the video to play it. Videos usually appear in Google Photos or your gallery within seconds as the system indexes them. If you cannot find it, check Downloads directly. You can move the file to Movies or DCIM to keep things tidy."
+        },
+        {
+          "h": "PC and Mac: Downloads folder",
+          "p": "On Windows or Mac, the video goes to your browser's default Downloads folder. Open it from the browser's download list or your file manager. The file is a standard MP4, ready to play in any media player or import into any video editor."
+        },
+        {
+          "h": "Keeping downloads organized",
+          "p": "If you save many videos, move them into folders by theme or creator so they stay navigable. Files keep their original quality and names, so you can tell them apart. A little organization at download time saves sorting later."
+        }
+      ],
+      "faqs": [
+        ["Where do downloads go on iPhone?", "In the Files app under Downloads. Move to Photos via Share → Save Video if you want them in your camera roll."],
+        ["Where do downloads go on Android?", "In the Downloads folder, then usually in Google Photos or your gallery after indexing."],
+        ["Where do downloads go on PC/Mac?", "In your browser's Downloads folder, as a standard MP4 file."]
+      ]
+    },
+    "tiktok-video-no-download-button": {
+      "h1": "TikTok Video No Download Button",
+      "intro": "Sometimes TikTok does not show a Save video button, or tapping it does nothing. This guide explains why the download button can be missing or blocked — creator privacy settings, restricted audio, in-app browsers — and what to do instead so you can still save the video you want.",
+      "sections": [
+        {
+          "h": "Why the Save button is missing",
+          "p": "TikTok does not show the Save video button on every post. Creators can disable downloads for their videos, and some content — such as videos with restricted audio or regional limits — may not offer the option at all. When the button is absent, the app simply does not provide a native save path for that post."
+        },
+        {
+          "h": "In-app browsers can block downloads",
+          "p": "If you are opening TikTok links inside another app (Instagram, Facebook, Discord, or an in-app browser), downloads may be blocked or the Save button may not appear. The fix is to copy the link and reopen it in a real browser — Safari on iPhone, or Chrome on Android — where the downloader works normally."
+        },
+        {
+          "h": "What to do instead",
+          "p": "Copy the video's link via Share → Copy link and paste it into the browser-based TikTok downloader. The tool reads the public video data and fetches the original file directly, bypassing the app's missing or disabled Save button entirely. This works on any device with a modern browser."
+        },
+        {
+          "h": "When nothing will work",
+          "p": "If the video is from a private account, has been deleted, or is region-restricted, no downloader can retrieve it. There is no public file to fetch, and those limits come from TikTok itself. Respect the creator's privacy setting rather than looking for a workaround."
+        }
+      ],
+      "faqs": [
+        ["Why is there no Save button on some videos?", "The creator may have disabled downloads, or the video may have restricted audio or regional limits. TikTok controls whether the button appears."],
+        ["Does the downloader work if the button is missing?", "Yes. Copy the link and paste it into the browser downloader. It fetches the public file directly without needing the app's Save button."],
+        ["Can in-app browsers block downloads?", "Yes. Open the link in Safari or Chrome instead of an in-app browser for reliable downloads."]
+      ]
+    },
+    "download-private-tiktok-videos": {
+      "h1": "Download Private TikTok Videos",
+      "intro": "This page explains plainly why private TikTok videos cannot be downloaded by any legitimate tool, and what you can do instead. TikTok serves private and friends-only content only to authorized, logged-in viewers, so there is no public file to retrieve.",
+      "sections": [
+        {
+          "h": "Why private downloads are not possible",
+          "p": "Private videos are not exposed to the public web. A downloader reads the same public data your browser would see without logging in, and for a private post that data contains no downloadable file. There is nothing to fetch, and bypassing the privacy setting is neither supported nor attempted."
+        },
+        {
+          "h": "What you can do instead",
+          "p": "If it is your own private video, you can change its visibility to public temporarily, download the clean file, and set it back to private. If it belongs to someone else, ask the creator to share the file or make the post available — that respects their choice."
+        },
+        {
+          "h": "Avoiding scam tools",
+          "p": "Sites that claim to download private videos are usually phishing for your login or spreading malware. A trustworthy downloader never asks for your TikTok password and openly states that private content is out of scope. Never enter your credentials on a site promising private downloads."
+        },
+        {
+          "h": "Deleted content",
+          "p": "Similarly, once a video is deleted there is no file left on TikTok's servers to retrieve. No tool keeps a copy of deleted content."
+        }
+      ],
+      "faqs": [
+        ["Can any tool download private videos?", "No legitimate tool can, because there is no public file to fetch. Services claiming otherwise are usually scams."],
+        ["Do you ask for my password?", "Never. A trustworthy downloader does not need your login, and any site that requests your TikTok password is a phishing risk."],
+        ["What about deleted videos?", "Once deleted, there is no file left on TikTok's servers. No tool can recover deleted content."],
+        ["How do I save my own private video?", "Temporarily set it to public, download the clean file, then set it back to private."]
+      ]
+    },
+    "download-all-tiktok-videos": {
+      "h1": "Download All TikTok Videos",
+      "intro": "There is no one-click way to download every video from a TikTok profile or hashtag. This guide explains why bulk profile exports do not exist in-app, how individual versus batch workflows differ, and what realistic options you have for saving multiple public videos.",
+      "sections": [
+        {
+          "h": "Why there is no bulk profile export",
+          "p": "TikTok does not offer a button to download every video from a profile or hashtag at once. Each video is a separate public post with its own link, so saving a whole collection means handling links one at a time or in small batches rather than clicking a single export button."
+        },
+        {
+          "h": "Individual vs. batch workflows",
+          "p": "For one or two videos, copy each link and download individually — it is quick and straightforward. For many videos, queue the public links and save them one after another. Batching changes the workflow (fewer copy-paste cycles), not the source: every file still comes from TikTok's servers at its original quality."
+        },
+        {
+          "h": "What you can queue",
+          "p": "Public video links work, including short vm.tiktok.com and vt.tiktok.com links. Private posts, profile URLs, hashtag pages, and deleted videos cannot be queued because they do not identify a single downloadable file."
+        },
+        {
+          "h": "Staying organized",
+          "p": "Name or sort files as they arrive so a large batch stays navigable. Move downloads into folders by creator or theme, and keep an eye on storage space since multiple videos add up quickly."
+        }
+      ],
+      "faqs": [
+        ["Can I download all videos from a profile at once?", "No. TikTok does not offer a bulk profile export. You download each public video individually or in small batches using their links."],
+        ["Can I download all videos with a hashtag?", "No. A hashtag page is not a list of downloadable files, so there is nothing to queue. You need the link to each specific video."],
+        ["Does batch downloading lower quality?", "No. Each file is fetched at its original quality, exactly as a single download would be."]
+      ]
+    },
+    "is-downloading-tiktok-videos-safe-legal": {
+      "h1": "Is Downloading TikTok Videos Safe and Legal?",
+      "intro": "Downloading TikTok videos for personal offline viewing is generally safe and low-risk, but republishing or commercial use can cross legal lines. This guide explains the difference between personal use and copyright infringement, audio licensing concerns, and how to stay within TikTok's terms of service.",
+      "sections": [
+        {
+          "h": "Personal use is generally fine",
+          "p": "Saving a public video for your own offline viewing, archiving, or personal reference is generally not illegal and is low-risk for most people. The downloader only accesses what TikTok serves publicly, and it does not store your downloads or track what you save."
+        },
+        {
+          "h": "Where it crosses the line",
+          "p": "Republishing someone else's video as your own, using it in a brand project, running ads, or monetizing content that uses another creator's work can infringe copyright. The clean downloaded file does not transfer any rights — it just gives you a better copy. Always ask the creator for permission for commercial use and credit them when you share."
+        },
+        {
+          "h": "Audio and music",
+          "p": "TikTok videos often contain licensed music. Downloading a video for personal use is one thing; extracting and reusing the audio in your own content, podcast, or video project may require separate rights from the music rights holder."
+        },
+        {
+          "h": "Safety of the downloader",
+          "p": "The browser-based downloader on this site requires no account, no password, and no app installation. It does not store your videos, keep a download history, or ask for personal data. Files travel directly from TikTok's servers to your device. Avoid any tool that asks for your TikTok login or promises to download private content — those are usually scams."
+        },
+        {
+          "h": "TikTok's terms of service",
+          "p": "Respect TikTok's terms of service and copyright law. Do not download private accounts, deleted content, or region-restricted uploads. Use common sense: treat other people's content the way you would want yours treated."
+        }
+      ],
+      "faqs": [
+        ["Is it legal to download TikTok videos?", "Saving a public video for personal offline viewing is generally not illegal. Republishing or commercially using someone else's video without permission can infringe copyright."],
+        ["Is the downloader safe?", "Yes. It runs in your browser with no account, no password, and no installation. It does not store your downloads or personal data."],
+        ["Can I use downloaded videos commercially?", "Only with the creator's permission. The downloaded file does not grant any rights to the content."],
+        ["Can I download private videos?", "No. Private videos have no public file to fetch, and no legitimate tool can retrieve them."]
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Comparison tables */
+.comparison-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+.comparison-table th,.comparison-table td{border:1px solid #333;padding:.75rem;text-align:left}
+.comparison-table th{background:#1a1a1a;color:#fff}
+.comparison-table tr:nth-child(even){background:#141414}
+.comparison-table td:first-child{font-weight:600}

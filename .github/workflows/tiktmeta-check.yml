@@ -1,0 +1,75 @@
+name: TiktMeta generator checks
+
+on:
+  pull_request:
+    paths:
+      - "tiktmeta/generator/**"
+      - ".github/workflows/tiktmeta-check.yml"
+  push:
+    branches:
+      - main
+      - fix/tiktmeta-security-seo
+    paths:
+      - "tiktmeta/generator/**"
+      - ".github/workflows/tiktmeta-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax check assets.mjs
+        run: node --check tiktmeta/generator/assets.mjs
+      - name: Syntax check build.mjs
+        run: node --check tiktmeta/generator/build.mjs
+      - name: Syntax check content.mjs
+        run: node --check tiktmeta/generator/content.mjs
+      - name: Syntax check data.mjs
+        run: node --check tiktmeta/generator/data.mjs
+      - name: Syntax check header.mjs
+        run: node --check tiktmeta/generator/header.mjs
+      - name: Syntax check i18n.mjs
+        run: node --check tiktmeta/generator/i18n.mjs
+      - name: Syntax check icons.mjs
+        run: node --check tiktmeta/generator/icons.mjs
+      - name: Syntax check ping-sitemaps.mjs
+        run: node --check tiktmeta/generator/ping-sitemaps.mjs
+      - name: Syntax check serve.mjs
+        run: node --check tiktmeta/generator/serve.mjs
+      - name: Syntax check server.mjs
+        run: node --check tiktmeta/generator/server.mjs
+      - name: Syntax check templates.mjs
+        run: node --check tiktmeta/generator/templates.mjs
+      - name: Validate locale JSON files
+        shell: bash
+        run: |
+          set -euo pipefail
+          find tiktmeta/generator/content -maxdepth 1 -type f -name '*.json' -print0 | while IFS= read -r -d '' file; do
+            node -e "JSON.parse(require('node:fs').readFileSync(process.argv[1], 'utf8'))" "$file"
+          done
+      - name: Install generator CSS dependencies
+        run: npm install --prefix tiktmeta/generator --no-audit --no-fund
+      - name: Build all TiktMeta locales
+        run: node tiktmeta/generator/build.mjs --all
+      - name: Compile production CSS
+        run: npm run build:css --prefix tiktmeta/generator
+      - name: Verify generated sitemap and headers
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s tiktmeta/frontend/sitemap.xml
+          test -s tiktmeta/frontend/robots.txt
+          test -s tiktmeta/frontend/_headers
+          test -s tiktmeta/frontend/_redirects
+          test -s tiktmeta/frontend/assets/css/tailwind.css
+          grep -q '<urlset' tiktmeta/frontend/sitemap.xml
+          grep -q 'max-age=86400' tiktmeta/frontend/_headers
+          node tiktmeta/generator/verify-build.mjs

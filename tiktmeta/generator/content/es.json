@@ -1,0 +1,1329 @@
+{
+  "ui": {
+    "nav": {
+      "home": "Inicio",
+      "tools": "Herramientas",
+      "blog": "Blog",
+      "howto": "Cómo usar",
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "faq": "Preguntas frecuentes"
+    },
+    "hero": {
+      "title": "Descargador TikTok — Sin Marca de Agua · Gratis",
+      "subtitle": "Pega el enlace y descarga en 3 segundos. Video en la calidad original del creador, sin marca de agua y sin reencodificación: un descargador de TikTok gratuito en línea, sin registro ni aplicación."
+    },
+    "cta": {
+      "title": "¿Listo para descargar?",
+      "text": "Comienza a descargar tus videos favoritos de TikTok sin marca de agua en su calidad original. Sin registro ni instalación.",
+      "btn": "Empezar"
+    },
+    "common": {
+      "safePrivate": "Seguro y privado",
+      "noReg": "Sin registro requerido",
+      "quickLinks": "Enlaces rápidos",
+      "legal": "Legal",
+      "tools": "Herramientas",
+      "rights": "Todos los derechos reservados.",
+      "freeForever": "Descargas rápidas. Gratis para siempre.",
+      "independent": "es un servicio independiente y no está afiliado, patrocinado ni asociado con TikTok ni ByteDance Ltd.",
+      "madeWith": "Hecho con",
+      "otherTools": "Más herramientas",
+      "otherToolsLead": "Todo lo que puedes guardar de TikTok, cada formato con su propia herramienta dedicada.",
+      "getStarted": "Comenzar",
+      "search": "Buscar",
+      "paste": "Pega un enlace de TikTok",
+      "download": "Descargar",
+      "open": "Abrir",
+      "language": "Idioma",
+      "searchLanguage": "Buscar idioma…",
+      "responsibleUse": "Uso responsable",
+      "relatedPages": "Páginas relacionadas",
+      "relatedPagesLead": "Páginas que responden a la misma pregunta",
+      "alternatives": "Alternativas",
+      "tryTool": "Prueba:",
+      "downloadTiktok": "descargar videos de TikTok sin marca de agua",
+      "openTool": "Abrir",
+      "relatedTools": "Herramientas relacionadas",
+      "relatedToolsLead": "Más herramientas como esta"
+    },
+    "footer": {
+      "tagline": "La forma más rápida y segura de descargar videos, fotos e historias de TikTok sin marca de agua. 100 % gratis, sin registro."
+    },
+    "steps": {
+      "title": "Descarga en 3 pasos",
+      "lead": "Tres pasos. Te llevará menos de 10 segundos."
+    },
+    "notFound": {
+      "title": "404 — Página no encontrada",
+      "text": "La página que buscas no existe o se ha movido.",
+      "back": "Volver al inicio",
+      "popular": "Herramientas populares"
+    }
+  },
+  "categoryLabels": {
+    "video": "Video",
+    "converter": "Convertidor",
+    "photo": "Foto",
+    "audio": "Audio",
+    "text": "Texto",
+    "device": "Dispositivo",
+    "pro": "Herramientas Pro"
+  },
+  "catCopy": {
+    "video": {
+      "intro": "Guarda cualquier video de TikTok con {t} — calidad original, sin marca de agua, directamente de los servidores de TikTok a tu dispositivo.",
+      "steps": [
+        [
+          "Abrir TikTok",
+          "Encuentra el video que quieres guardar en la app o en tiktok.com."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace. Los enlaces cortos vm.tiktok.com y vt.tiktok.com también funcionan."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega el enlace de arriba y presiona Buscar, luego elige tu formato."
+        ]
+      ]
+    },
+    "converter": {
+      "intro": "Convierte TikTok al formato que necesitas con {t}. Sin reencodificación por nuestra parte: obtemos el archivo original y lo entregamos en el formato de destino.",
+      "steps": [
+        [
+          "Copiar el enlace de TikTok",
+          "Usa Compartir → Copiar enlace desde la app o la barra de direcciones."
+        ],
+        [
+          "Pegar y convertir",
+          "Pega el enlace de arriba y presiona Buscar para analizar la publicación."
+        ],
+        [
+          "Descargar",
+          "Elige el formato de salida y el archivo va directamente a tu dispositivo."
+        ]
+      ]
+    },
+    "photo": {
+      "intro": "Descarga fotos, carruseles y portadas de TikTok en alta resolución con {t}. Cada imagen se entrega como JPG de calidad completa.",
+      "steps": [
+        [
+          "Encontrar la publicación",
+          "Abre la foto, carrusel o presentación de diapositivas que quieras guardar."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega arriba, presiona Buscar y guarda cada imagen individualmente."
+        ]
+      ]
+    },
+    "audio": {
+      "intro": "Extrae y guarda el audio de TikTok con {t} — música, voces y sonidos originales entregados como MP3.",
+      "steps": [
+        [
+          "Copiar el enlace del video",
+          "Comparte → Copiar enlace en el video cuyo sonido quieras."
+        ],
+        [
+          "Pegar y extraer",
+          "Pega arriba y presiona Buscar."
+        ],
+        [
+          "Descargar audio",
+          "Elige MP3 y el sonido se guarda en tu dispositivo."
+        ]
+      ]
+    },
+    "text": {
+      "intro": "Obtén pies de foto, transcripciones y más de cualquier video de TikTok con {t}. Copia el texto o descárgalo como TXT o SRT.",
+      "steps": [
+        [
+          "Copiar el enlace del video",
+          "Comparte → Copiar enlace."
+        ],
+        [
+          "Pegar y generar",
+          "Pega arriba y presiona Buscar."
+        ],
+        [
+          "Copiar o descargar",
+          "Copia el texto o descárgalo como TXT / SRT con marcas de tiempo."
+        ]
+      ]
+    },
+    "device": {
+      "intro": "{t} — instrucciones paso a paso para descargar videos de TikTok en tu dispositivo, con dónde termina cada archivo y cómo solucionar problemas comunes.",
+      "steps": [
+        [
+          "Abrir TikTok",
+          "Encuentra el video que quieres guardar."
+        ],
+        [
+          "Copiar el enlace",
+          "Toca Compartir → Copiar enlace."
+        ],
+        [
+          "Pegar y descargar",
+          "Pega arriba, presiona Buscar y guarda el archivo en tu dispositivo."
+        ]
+      ]
+    },
+    "pro": {
+      "intro": "{t} — una utilidad gratuita basada en el navegador. Sin instalación, sin registro, funciona en cualquier navegador moderno.",
+      "steps": [
+        [
+          "Abrir la herramienta",
+          "No se requiere instalación — se ejecuta en tu navegador."
+        ],
+        [
+          "Agregar tu fuente",
+          "Pega un enlace de TikTok o usa los controles proporcionados."
+        ],
+        [
+          "Obtener el resultado",
+          "El resultado se genera al instante y está listo para usar."
+        ]
+      ]
+    }
+  },
+  "toolFaq": [
+    [
+      "¿{t} es gratis?",
+      "Sí. 100 % gratis, sin registro, sin suscripciones."
+    ],
+    [
+      "¿Necesito instalar algo?",
+      "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."
+    ],
+    [
+      "¿Qué calidad obtengo?",
+      "Lo que subió el creador — ni más ni menos. Nunca volvemos a comprimir ni a escalar."
+    ],
+    [
+      "¿Es seguro?",
+      "No almacenamos nada de lo que descargas. Los archivos van directamente de TikTok a tu dispositivo."
+    ]
+  ],
+  "blogBody": {
+    "intro": "{t} — una guía clara y práctica. Todo lo que necesitas saber, sin relleno.",
+    "sections": [
+      [
+        "Descripción general",
+        "Esta guía cubre {t} en pasos sencillos que puedes seguir en cualquier dispositivo."
+      ],
+      [
+        "Paso a paso",
+        "Comienza copiando el enlace de TikTok con el que quieras trabajar (Compartir → Copiar enlace). Pégalo en la herramienta de arriba y presiona Buscar."
+      ],
+      [
+        "Consejos",
+        "Usa el enlace de la app original cuando sea posible, mantén el video público y da crédito al creador cuando compartas."
+      ],
+      [
+        "Preguntas frecuentes",
+        "Si una descarga no comienza, confirma que el video es público y que el enlace apunta a una publicación específica, no a un perfil."
+      ]
+    ],
+    "updated": "Actualizado 27 de noviembre de 2026",
+    "by": "Por"
+  },
+  "pageBody": {
+    "howto": {
+      "intro": "Una guía paso a paso para descargar videos de TikTok sin marca de agua en cualquier dispositivo, con instrucciones específicas para iPhone, Android y computadora: dónde termina cada archivo, qué permisos se te pedirán y cómo solucionar los problemas más comunes.",
+      "stats": [
+        {
+          "value": "30 seg",
+          "label": "Tiempo promedio"
+        },
+        {
+          "value": "100 %",
+          "label": "Seguro y privado"
+        },
+        {
+          "value": "HD",
+          "label": "Calidad máxima"
+        }
+      ],
+      "sections": [
+        {
+          "h": "Descargar en 4 pasos desde cualquier dispositivo",
+          "p": "El mismo método funciona en PC, Mac, Android, iPhone y tabletas. Solo necesitas un enlace público de TikTok y un navegador.",
+          "steps": [
+            "Abre TikTok y encuentra el video, carrusel o historia que quieras guardar, en la app o en tiktok.com.",
+            "Copia el enlace: toca Compartir → Copiar enlace. Los enlaces cortos vm.tiktok.com y vt.tiktok.com también funcionan.",
+            "Pega la URL en el campo de arriba y presiona Buscar para leer la publicación.",
+            "Descarga: elige Video HD, MP3 o imágenes. El archivo va directo a tu dispositivo."
+          ]
+        },
+        {
+          "h": "En PC (Windows, Mac, Linux)",
+          "p": "El flujo de escritorio es el mismo en todos los navegadores, y el archivo limpio llega directamente a tu editor.",
+          "steps": [
+            "Abre tiktok.com en tu navegador (Chrome, Firefox, Edge o Safari) y encuentra el video. Si lo viste en tu teléfono, envíate el enlace por WhatsApp o Telegram y ábrelo en la computadora.",
+            "Copia la URL directamente de la barra de direcciones, o usa el botón Compartir → Copiar enlace del propio video.",
+            "Ve a TiktMeta, pega el enlace con Ctrl+V (Cmd+V en Mac) y presiona Buscar.",
+            "Elige Video HD o Audio MP3. El archivo llega a tu carpeta de Descargas con extensión .mp4 o .mp3, listo para arrastrar a CapCut, Premiere o DaVinci.",
+            "Si el video se abre en una nueva pestaña del navegador en lugar de descargarse, haz clic derecho en la imagen y elige Guardar video como para guardarlo donde quieras."
+          ],
+          "tip": "Consejo: el panel de descargas del navegador (Ctrl+J en Windows y Linux) muestra el archivo que acabas de guardar con un acceso directo a su carpeta, por si no puedes encontrarlo."
+        },
+        {
+          "h": "En Android",
+          "p": "Android maneja las descargas limpiamente a través de Chrome, y el archivo aparece en tu galería en cuestión de segundos.",
+          "steps": [
+            "Abre TikTok, encuentra el video y toca Compartir → Copiar enlace.",
+            "Abre Chrome (o tu navegador habitual), ve a TiktMeta y mantén presionado el campo de búsqueda para elegir Pegar.",
+            "Toca Busca y elige tu formato. La primera vez, el navegador puede pedir permiso para descargar archivos o acceder al almacenamiento: acepta, ya que solo lo pide una vez.",
+            "El archivo termina en la carpeta Descargas de tu almacenamiento interno. Los videos MP4 aparecen en tu app Galería o en Google Photos tan pronto como el sistema los indexa, generalmente en cuestión de segundos.",
+            "Si no lo ves en la galería, abre la app Archivos de tu teléfono, ve a Descargas y ábrelo desde allí. También puedes moverlo a Películas o DCIM para mantener las cosas ordenadas."
+          ],
+          "tip": "Consejo: si descargaste varios archivos seguidos, como las fotos de un carrusel, en Chrome toca los tres puntos → Descargas para verlos todos sin salir del navegador."
+        },
+        {
+          "h": "En iPhone o iPad",
+          "p": "En iOS, Safari es el navegador que maneja las descargas correctamente, y el archivo llega a la app Archivos.",
+          "steps": [
+            "Abre TikTok, encuentra el video y toca Compartir → Copiar enlace.",
+            "Abre Safari. En iOS, Safari es el navegador que maneja las descargas de archivos; otros navegadores pueden no ofrecer la opción de guardar.",
+            "Ve a TiktMeta, mantén presionado el campo de búsqueda, toca Pegar y luego Busca.",
+            "Toca Descargar. Safari te pedirá confirmación y, una vez aceptes, aparece una flecha de descarga junto a la barra de direcciones mostrando el progreso.",
+            "El archivo se guarda en la app Archivos, en En mi iPhone o iCloud Drive (según tu configuración), en la carpeta Descargas.",
+            "Para moverlo a tu galería, abre Archivos, mantén presionado el video, toca Compartir y elige Guardar video. iOS pedirá permiso para acceder a Fotos la primera vez; después, el video aparecerá en tu carrete como cualquier otro."
+          ],
+          "tip": "Consejo: en Ajustes → Safari → Descargas puedes elegir En mi iPhone en lugar de iCloud Drive, para que las descargas no consuman tu almacenamiento de iCloud."
+        },
+        {
+          "h": "Video MP4 en HD",
+          "p": "El video completo con imagen y audio en un solo archivo MP4 usando el códec H.264, el estándar que usa TikTok y que todo dispositivo, editor y plataforma reconoce sin conversión. Se descarga sin marca de agua ni @nombre de usuario, porque es la versión original del creador, no la copia con el logotipo que genera el botón Guardar de la app. Obtienes hasta 1080p, según lo publicado. Es ideal para editar en CapCut o Premiere, archivar o volver a publicar en Reels y Shorts con el permiso y crédito del autor."
+        },
+        {
+          "h": "Audio MP3",
+          "p": "Solo la pista de sonido del video, extraída y entregada como MP3, el formato que reproduce cualquier teléfono, computadora o estéreo de auto. Es perfecto para canciones virales, efectos de sonido, clips de podcast o voces. Dos cosas que debes tener en cuenta: obtienes el audio exactamente como suena en ese video específico, con las voces o mezclas que el creador agregó, y la calidad final depende de la pista original, porque la extracción no puede mejorar lo que no está ahí. Para escuchar personalmente o como tono de llamada es ideal; para uso comercial, aclara los derechos primero."
+        },
+        {
+          "h": "Imágenes JPG de carruseles",
+          "p": "Cuando pegas el enlace de un deslizador o carrusel, TiktMeta detecta cada imagen y te permite descargarlas una por una como JPGs de alta resolución. Un carrusel no es un MP4: TikTok lo publica como imágenes separadas más una pista de audio, así que también puedes obtener el sonido por separado como MP3. Y si la primera diapositiva tiene movimiento, es una Foto en vivo, así que puedes guardar tanto la foto fija como su video MP4 con la animación. Las imágenes están numeradas, lo que facilita mantener el orden original."
+        },
+        {
+          "h": "¿Qué determina la resolución?",
+          "p": "Lo que subió el creador, nada más. TikTok mantiene el video a la resolución de la publicación original (1080 por 1920 si se filmó verticalmente con un teléfono reciente), y TiktMeta localiza la mejor versión de ese archivo que existe. Si el video se grabó en 720p, se publicó desde una app de terceros, o TikTok lo recomprimió, no hay una copia en 1080p en ningún servidor, y ningún descargador honesto puede fabricar una: escalar solo infla el tamaño del archivo y desenfoca la imagen. Así que la calidad que ves en la app es la calidad que descargas."
+        },
+        {
+          "h": "Soluciones a problemas comunes",
+          "p": "La descarga no inicia: verifica que el video sea público y que el enlace apunte a una publicación específica, no a un perfil. En iPhone usa Safari, el navegador que maneja las descargas en iOS. Si al tocar Descargar no pasa nada, probablemente tu navegador lo haya bloqueado, así que busca el aviso junto a la barra de direcciones y permítelo. Como último recurso, copia el enlace nuevamente desde el botón Compartir de TikTok y repite el proceso.\n\nEl video se ve borroso o de baja calidad: TiktMeta descarga la máxima calidad que TikTok ofrece para ese video, sin recomprimirlo. Si el original se subió en baja resolución, no existe una copia mejor en ningún servidor. Mira cómo se ve el video dentro de la app; si no es nítido ahí tampoco, esa es la calidad real del archivo.\n\nEl enlace no es reconocido: cópialo desde la opción Copiar enlace del botón Compartir. Los enlaces largos (tiktok.com/@usuario/video/...) funcionan, y también los cortos vm.tiktok.com y vt.tiktok.com que genera la app móvil. Lo que no funciona: enlaces reacortados mediante otros servicios como bit.ly, ni enlaces a perfiles o hashtags. La URL debe apuntar a una publicación específica.\n\nEl enlace corto da error: estos enlaces cortos los genera la app móvil cuando compartes, y TiktMeta los acepta y los resuelve automáticamente. Si un enlace específico falla, suele ser porque se copió incompleto o la redirección de TikTok expiró. La solución rápida es abrir el enlace en tu navegador para llegar al video, copiar la URL larga de la barra de direcciones y pegar esa en su lugar.\n\nEsperaba un MP4 pero obtuve fotos sueltas: la publicación es un carrusel, no un video. TikTok publica los deslizadores como imágenes JPG separadas con el audio por separado, y así se entregan. No es una descarga fallida; es el formato en el que existe el contenido.\n\nLa descarga se detiene a mitad: en una conexión inestable el navegador puede cortar la transferencia y dejar un archivo incompleto que no se reproduce. Borra ese archivo, revisa tu conexión o cambia de datos móviles a Wi-Fi, e intenta de nuevo."
+        },
+        {
+          "h": "Uso responsable del contenido descargado",
+          "p": "TiktMeta facilita la descarga de contenido público de TikTok. Los usuarios son responsables de cumplir con las leyes de derechos de autor y los términos de servicio de TikTok. Recomendamos usar el contenido descargado para uso personal, dar crédito al creador original al compartir, o solicitar permiso para uso comercial. No promovemos la infracción de derechos de autor."
+        }
+      ],
+      "features": [
+        {
+          "icon": "user-check",
+          "title": "Sin registro, sin cuotas artificiales",
+          "text": "Descarga sin cuentas premium y sin esperas artificiales entre descargas. Lo único que existe es una protección automática contra abuso que el uso normal nunca activa."
+        },
+        {
+          "icon": "zap",
+          "title": "Calidad HD original",
+          "text": "Recibes el mismo archivo que reproduce TikTok en la app, sin recompresión. Si el creador publicó en 1080p, descargas 1080p; si subió en menor calidad, esa es la calidad real que existe."
+        },
+        {
+          "icon": "music",
+          "title": "Extraer audio MP3",
+          "text": "Extrae la pista de sonido de cualquier video como MP3: música, efectos, voces o clips de podcast. Sin conversores que instalar y sin programas de terceros."
+        },
+        {
+          "icon": "image",
+          "title": "Fotos y carruseles",
+          "text": "Los deslizadores se descargan foto por foto como JPGs de alta resolución, con el audio disponible por separado como MP3. Las Fotos en vivo con movimiento se detectan también, y puedes guardar su MP4."
+        }
+      ],
+      "faqs": [
+        [
+          "¿Puedo descargar videos de TikTok en mi teléfono?",
+          "Sí. TiktMeta funciona en cualquier teléfono directamente desde el navegador, sin nada que instalar. En Android, los archivos van a la carpeta Descargas y los videos aparecen en tu galería tan pronto como el sistema los indexa. En iPhone, usa Safari: los archivos se guardan en la app Archivos, y desde allí puedes moverlos a Fotos con Compartir → Guardar video."
+        ],
+        [
+          "¿Necesito instalar una app?",
+          "No. TiktMeta es una herramienta 100 % web: todo lo que necesitas es un navegador moderno como Chrome, Safari, Firefox o Edge. Sin registro, sin instalación y sin extensiones, razón por la cual funciona igual en un teléfono, una tableta o una computadora."
+        ],
+        [
+          "¿Cuánto tarda la descarga?",
+          "Por lo general solo unos segundos para un video típico, ya que el archivo viaja directamente de TikTok a tu dispositivo sin procesamiento intermedio. Los archivos más grandes y de mayor resolución tardan más y dependen de la velocidad de tu conexión. Un promedio de 30 segundos es típico para un clip estándar en una red estable."
+        ],
+        [
+          "¿Dónde se guarda el archivo descargado?",
+          "En PC y Mac, en la carpeta de Descargas del navegador, que puedes cambiar en su configuración. En Android, en la carpeta Descargas del almacenamiento interno, visible desde la app Archivos y tu galería. En iPhone, en la app Archivos, dentro de la carpeta Descargas en En mi iPhone o iCloud Drive, según cómo esté configurado Safari."
+        ],
+        [
+          "¿Por qué el video no aparece directamente en Fotos en iPhone?",
+          "Porque iOS trata las descargas de Safari como archivos, no como fotos: por seguridad, una página web no puede escribir directamente en tu galería. El video queda en la app Archivos, y moverlo a Fotos toma dos toques: mantén presionado el archivo, elige Compartir y luego Guardar video. La primera vez, iOS pide permiso para acceder a Fotos; después, el proceso es inmediato."
+        ]
+      ],
+      "cta": {
+        "title": "¿Listo para descargar?",
+        "text": "Comienza a descargar tus videos y fotos favoritos de TikTok sin marca de agua en alta calidad. Sin registro ni instalación.",
+        "label": "Comenzar"
+      }
+    },
+    "about": {
+      "intro": "{site} es un descargador de TikTok gratuito e independiente, construido para ser rápido, limpio y realmente útil. Funciona completamente en tu navegador, no almacena nada de lo que descargas, y funciona igual en cualquier dispositivo: sin cuenta, sin app y sin marca de agua.",
+      "subtitle": "El descargador de TikTok rápido, limpio y sin complicaciones.",
+      "sections": [
+        [
+          "¿Qué es TiktMeta?",
+          "TiktMeta es un descargador de TikTok en línea que guarda videos, fotos, historias, carruseles, Fotos en vivo y audio MP3 sin la marca de agua. Funciona directamente desde el navegador, sin nada que instalar, en cualquier dispositivo: teléfono, tableta o computadora. Pegas un enlace público, presionas Buscar, y el archivo original viaja directamente de TikTok a tu dispositivo.\n\nLa idea es deliberadamente estrecha. Hay un solo trabajo: obtener una copia limpia de un video público de TikTok, y la herramienta lo hace sin cuentas, suscripciones ni un laberinto de botones. Todo lo demás en el sitio existe para explicar ese trabajo claramente y ayudarte a usar el resultado de manera responsable."
+        ],
+        [
+          "¿Por qué existe TiktMeta?",
+          "TiktMeta fue creado para que creadores y usuarios cotidianos puedan guardar una copia de sus propios videos y de contenido público que tengan permiso de conservar, en calidad original y sin complicaciones. Muchas herramientas existentes imponen límites de descarga, entierran el archivo bajo publicidad o exigen registro antes de hacer cualquier cosa. Esa fricción es innecesaria para una tarea que debería tomar segundos.\n\nPor eso el objetivo es simple: cualquiera debería poder guardar su contenido de TikTok en la máxima calidad que existe, en cualquier dispositivo, gratis y sin sorpresas. La herramienta es una alternativa pequeña y respetuosa de la privacidad a las opciones desordenadas que hay ahí fuera: rápida de usar, honesta sobre sus límites y clara sobre lo que hará y lo que no hará."
+        ],
+        [
+          "¿Cómo se mantiene gratuita?",
+          "TiktMeta es gratuita para todos, sin cuentas y sin cobros por descarga. El servicio se mantiene funcionando gracias a publicidad discreta que cubre el costo de los servidores y el dominio, así que la herramienta nunca pide pago. No hay un nivel premium que desbloquee un mejor archivo, porque la copia original limpia es la oferta estándar, no un producto adicional.\n\nUna medida ligera contra el abuso mantiene el servicio responsivo para todos, y el uso normal nunca lo nota. El objetivo es una herramienta que siga siendo rápida y disponible sin convertir la descarga en una transacción. Gratis no tiene por qué significar lento, limitado o cubierto de ventanas emergentes, y este sitio está construido para demostrarlo."
+        ],
+        [
+          "Privacidad y uso responsable",
+          "TiktMeta no almacena ningún video, imagen ni dato personal en sus servidores. Todo el contenido viaja directamente de TikTok a tu dispositivo, y no se guarda ningún historial de descargas ni actividad. Cuando cierras la pestaña, no hay registro de lo que buscaste. Eso protege tu privacidad y, como bonificación, hace las descargas más rápidas.\n\nRecomendamos usar el contenido descargado de manera ética: respeta los derechos de autor, da crédito al creador original cuando compartes, y pide permiso antes de cualquier uso comercial. La herramienta solo funciona con contenido público y no promueve la infracción de derechos de autor. Sentido común y respeto por las personas detrás de los videos es todo lo que pedimos."
+        ]
+      ],
+      "featuresTitle": "¿Qué puedes hacer con TiktMeta?",
+      "features": [
+        {
+          "icon": "video",
+          "title": "Descargar videos HD",
+          "text": "El video completo sin marca de agua, hasta la resolución que subió el creador — generalmente 1080p. Sin reencodificación, sin logotipo."
+        },
+        {
+          "icon": "music",
+          "title": "Extraer audio MP3",
+          "text": "Conserva el sonido original de un video como MP3 en un clic, listo para escuchar sin conexión o como tono de llamada."
+        },
+        {
+          "icon": "image",
+          "title": "Carruseles y Fotos en vivo",
+          "text": "Descarga cada imagen de un carrusel por separado, o guarda una Foto en vivo tanto como imagen fija como su video en movimiento."
+        },
+        {
+          "icon": "user-check",
+          "title": "Sin registro ni límites",
+          "text": "100 % gratis, sin cuentas y sin límites de descarga. Solo pega un enlace y guarda."
+        }
+      ],
+      "cta": {
+        "title": "¿Listo para probarlo?",
+        "text": "Pega un enlace de TikTok y descarga tu contenido en segundos, en calidad original.",
+        "label": "Ir al descargador"
+      }
+    },
+    "contact": {
+      "intro": "¿Preguntas, comentarios o una solicitud DMCA? Contacta al equipo de {site}.",
+      "sections": [
+        [
+          "Correo electrónico",
+          "support@tiktmeta.com"
+        ],
+        [
+          "Tiempo de respuesta",
+          "Por lo general respondemos dentro de 1–2 días hábiles."
+        ]
+      ]
+    },
+    "faq": {
+      "subtitle": "Todo lo que necesitas saber sobre TiktMeta: cómo funciona, qué es legal, cómo protegemos tu privacidad y qué hacer cuando algo sale mal.",
+      "sections": [],
+      "groups": [
+        {
+          "title": "General",
+          "desc": "Lo básico: qué es TiktMeta, cuánto cuesta y en qué dispositivos puedes usarlo.",
+          "items": [
+            [
+              "¿Qué es TiktMeta y para qué sirve?",
+              "TiktMeta es una herramienta web gratuita que te permite descargar videos, fotos y audio públicos de TikTok directamente desde tu navegador. Pega el enlace, presiona un botón y obtienes el archivo en calidad original, sin marca de agua, listo para guardar en tu dispositivo. Está creada para creadores que quieren conservar una copia de su propio contenido, para archivar videos que te gustan y para verlos sin conexión. Si quieres una guía paso a paso, visita nuestra página de cómo descargar."
+            ],
+            [
+              "¿TiktMeta es realmente gratis?",
+              "Sí, completamente. No hay nivel premium, ni suscripción oculta, ni funciones bloqueadas detrás de un muro de pago. Cada opción —video sin marca de agua, calidad HD, fotos de carrusel y audio MP3— está disponible para cada usuario sin costo. El servicio se financia con la publicidad que se muestra en la página, así que nunca pedimos datos de pago ni te enviamos a una caja de pago. Si alguna vez llegas a una página que finge ser TiktMeta y pide dinero, no es la nuestra."
+            ],
+            [
+              "¿Hay un límite diario de descargas?",
+              "No hay cuotas pagas ni planes premium: puedes descargar lo que necesites bajo uso personal normal. Hay una protección automática contra el uso abusivo: un límite generoso de descargas en calidad original por conexión y día, más un freno para bots o scripts que disparan cientos de solicitudes por minuto, para que el servicio siga siendo rápido para todos. El uso personal regular nunca alcanza ese límite. Si ves un mensaje de espera, simplemente intenta de nuevo más tarde."
+            ],
+            [
+              "¿Necesito crear una cuenta o iniciar sesión?",
+              "No. TiktMeta funciona sin registro, sin dirección de correo electrónico y sin iniciar sesión en TikTok. Nunca necesitas conectar tu cuenta de TikTok ni darnos acceso a ella. Una herramienta simple no debería requerir que entregues tus datos solo para usarla. Abre el sitio, pega el enlace y descarga. Esto también es parte de nuestro compromiso con la privacidad, que puedes leer en nuestra política de privacidad."
+            ],
+            [
+              "¿Funciona en todos los dispositivos y sistemas operativos?",
+              "Sí. Como es una aplicación web, TiktMeta se ejecuta en cualquier dispositivo con un navegador moderno: iPhone y iPad (Safari), Android (Chrome, Samsung Internet, Firefox), Windows, macOS y Linux. No depende de una app de tienda de aplicaciones ni de una extensión de navegador, así que tu versión del sistema operativo no importa mientras el navegador esté razonablemente actualizado. El diseño se adapta automáticamente al tamaño de la pantalla, así que la experiencia en móvil es tan cómoda como en escritorio."
+            ],
+            [
+              "¿Por qué hay anuncios en TiktMeta?",
+              "Porque son nuestra única fuente de ingresos. Ejecutar los servidores que procesan los videos, el ancho de banda y el dominio tiene un costo mensual real, y la publicidad es lo que lo cubre. Ningún anuncio es necesario para descargar: los botones de descarga están en los propios resultados de TiktMeta. Si ves un anuncio engañoso con botones de descarga falsos, no proviene de nuestros resultados, y agradeceríamos que lo reportaras a través de la página de contacto."
+            ]
+          ]
+        },
+        {
+          "title": "Legalidad y derechos de autor",
+          "desc": "Qué puedes y no puedes hacer con el contenido que descargas, y cómo respetamos a los creadores.",
+          "items": [
+            [
+              "¿Es legal descargar videos de TikTok?",
+              "Descargar un video público para visualización privada, guardar una copia de tu propio contenido o usarlo con el permiso explícito del creador es generalmente una práctica aceptada. Lo que puede ser ilegal es lo que sucede después: redistribuir, monetizar o reclamar el trabajo de otra persona sin autorización infringe los derechos de autor. TiktMeta solo proporciona acceso técnico al archivo; la responsabilidad de cómo se usa recae en el usuario. Por favor respeta tanto las leyes de tu país como los términos de servicio de TikTok. Más detalles están en nuestros términos de uso."
+            ],
+            [
+              "¿Puedo volver a publicar videos de otras personas en mis propias cuentas?",
+              "Solo con el permiso del creador original. Un video de TikTok es una obra protegida por derechos de autor desde el momento en que se publica, y subirlo a tu cuenta de Instagram, YouTube o TikTok como si fuera tuyo puede resultar en una reclamación, eliminación de contenido o suspensión de la cuenta. Si quieres compartirlo, el enfoque correcto es pedir permiso, siempre acreditar al autor y, cuando sea posible, usar las funciones nativas de compartir de la plataforma. Descargar para inspirarte o archivar no es lo mismo que redistribuir."
+            ],
+            [
+              "Soy creador y alguien descargó mi video. ¿Qué puedo hacer?",
+              "Primero, TiktMeta no almacena ni aloja tu contenido: solo procesa temporalmente el enlace público que el usuario pega, así que no hay nada en nuestros servidores que eliminar. Si encuentras a alguien republicando tu trabajo sin permiso, la reclamación debe ir a la plataforma donde se subió. Dicho esto, si crees que TiktMeta se está usando para infringir tus derechos, tenemos un procedimiento de queja formal descrito en nuestra página DMCA, y respondemos a cada solicitud legítima."
+            ],
+            [
+              "¿Está TiktMeta afiliado con TikTok o ByteDance?",
+              "No. TiktMeta es un servicio completamente independiente sin relación comercial, legal o técnica con TikTok, ByteDance ni ninguna de sus empresas afiliadas. No estamos respaldados, patrocinados ni aprobados por ellos. TikTok es una marca registrada de su dueño, y la mencionamos solo para describir con qué plataforma es compatible nuestra herramienta. Nuestro servicio se limita a acceder a contenido que ya es público en internet y facilitar que el usuario lo descargue."
+            ],
+            [
+              "¿Puedo descargar videos de cuentas privadas?",
+              "No. TiktMeta solo puede procesar contenido que sea público en TikTok, es decir, videos que cualquiera puede ver sin iniciar sesión. Si un perfil es privado, si un video está configurado solo para amigos, o si el creador ha restringido la visibilidad por región o edad, nuestro sistema no puede acceder a él y mostrará un error. No ofrecemos, y nunca ofreceremos, ninguna forma de saltar esas configuraciones, porque hacerlo violaría la privacidad que el creador ha elegido para su contenido."
+            ]
+          ]
+        },
+        {
+          "title": "Privacidad y seguridad",
+          "desc": "Qué datos tocamos, qué no tocamos y por qué puedes usar TiktMeta con tranquilidad.",
+          "items": [
+            [
+              "¿TiktMeta almacena mis videos o los enlaces que pego?",
+              "No. Cuando pegas un enlace, nuestro servidor lo busca, recupera la URL del archivo original y te la entrega para que la descarga ocurra directamente en tu dispositivo. Ese procesamiento es temporal y dura unos segundos; no guardamos copias de los videos, ni historial de enlaces vinculado a ti, ni un perfil de lo que descargas. Los únicos registros que existen son los registros técnicos estándar del servidor, retenidos brevemente para detectar errores y abuso."
+            ],
+            [
+              "¿Necesito instalar algo en mi dispositivo?",
+              "No, nada en absoluto. TiktMeta funciona completamente en el navegador, así que no hay apps, extensiones, programas ni perfiles de configuración que instalar. Esto importa para la seguridad: muchas apps de descargador de TikTok incluyen adware o solicitan permisos innecesarios en tu teléfono. Con una herramienta web ese riesgo no existe, porque nada se ejecuta fuera de la pestaña del navegador. Si cualquier página te pide instalar un archivo APK o una extensión para usar TiktMeta, ciérrala: no es nuestra."
+            ],
+            [
+              "¿Es seguro usar TiktMeta?",
+              "Sí. Cada conexión entre tu dispositivo y nuestros servidores está encriptada con HTTPS, la misma tecnología que protege la banca en línea. No pedimos registro, contraseñas ni datos personales, así que no hay credenciales que puedan filtrarse. También limitamos las solicitudes por dirección IP para reducir el abuso y los ataques automatizados. Los archivos que descargas son los mismos que TikTok sirve a su propia app, sin modificaciones ni código añadido."
+            ],
+            [
+              "¿Qué cookies usa TiktMeta?",
+              "TiktMeta no establece cookies propias para rastreo. Nuestra red publicitaria puede usar cookies e identificadores, y si visitas desde Europa esos no se cargan hasta que aceptas el aviso, que puedes cambiar en cualquier momento en la configuración de privacidad en el pie de página. Las estadísticas de visitantes se miden con análisis amigables con la privacidad que no establecen cookies ni identifican a los usuarios. No usamos cookies para identificarte personalmente ni para rastrear tus descargas. Todos los detalles están en nuestra política de cookies y política de privacidad."
+            ],
+            [
+              "¿Recopilan datos personales de los usuarios?",
+              "Recopilamos el mínimo indispensable. No pedimos nombre, correo electrónico ni número de teléfono, porque nada de eso se necesita para usar el servicio. Lo que se procesa automáticamente es información técnica como tu dirección IP, tipo de navegador y páginas visitadas, que usamos de forma agregada para medir el tráfico y mantener la seguridad. Los proveedores de publicidad pueden establecer cookies bajo sus propias políticas, y en Europa solo si aceptas. Si nos escribes a través del formulario de contacto, usamos tu correo solo para responder. Todos los detalles están en nuestra política de privacidad."
+            ]
+          ]
+        },
+        {
+          "title": "Problemas comunes",
+          "desc": "Si algo no sale como esperas, la solución probablemente está aquí.",
+          "items": [
+            [
+              "El enlace que pego no funciona. ¿Qué hago?",
+              "Primero, verifica que copiaste el enlace completo del botón Compartir → Copiar enlace de TikTok. Los formatos válidos se ven como tiktok.com/@usuario/video/..., vm.tiktok.com/... o vt.tiktok.com/.... Si el enlace vino de un mensaje, asegúrate de que no esté cortado y que no contenga texto extra. Si sigue fallando, verifica que el video sea público y esté disponible en tu región. Ocasionalmente TikTok cambia su estructura interna y necesitamos unas horas para adaptarnos; en ese caso, intenta de nuevo un poco más tarde."
+            ],
+            [
+              "El video descargado tiene un logo o una marca. ¿Por qué?",
+              "TiktMeta descarga la versión original del video exactamente como la publicó el creador, sin la marca de agua que TikTok agrega al compartir. Sin embargo, si el creador insertó un logotipo, un nombre de usuario o una firma mientras editaba —por ejemplo en CapCut u otro editor— ese elemento es parte de los fotogramas del video mismo, no una capa separada. Por lo tanto aparecerá en cualquier descarga, porque es contenido hecho por el autor. No hay forma de obtener ese video sin esa marca, ya que nunca existió sin ella."
+            ],
+            [
+              "En iPhone el video se abre en el navegador en lugar de descargarse",
+              "Eso es comportamiento normal de Safari en iOS, no un error de TiktMeta. Cuando el video se abre en una pestaña nueva, mantén presionado sobre él y elige Guardar en Fotos o Descargar archivo vinculado. También puedes tocar el icono de descargas, la flecha en la barra superior de Safari, y desde allí presionar Compartir → Guardar video. Si usas Chrome en iPhone, el archivo va a la app Archivos, desde donde puedes moverlo a Fotos. Todo el proceso se explica paso a paso en nuestra página de cómo descargar."
+            ],
+            [
+              "Dice que el video no existe o fue eliminado",
+              "Ese mensaje aparece cuando TikTok ya no sirve el video en la dirección que pegaste. Las causas más comunes son que el creador lo eliminó, lo cambió a privado, cambió su nombre de usuario, o que TikTok lo retiró por violar sus directrices. También ocurre con videos restringidos por región o edad. TiktMeta no guarda copias de ningún contenido, así que si el video ya no está disponible públicamente, no podemos recuperarlo. Si crees que sigue en línea, abre el enlace en tu navegador para confirmarlo y cópialo de nuevo."
+            ],
+            [
+              "¿Cómo reporto un error o sugiero una mejora?",
+              "Nos encantaría saber de ti. Escríbenos a través de la página de contacto e incluye, si es posible, el enlace del video que falla, el dispositivo y navegador que usas, y una breve descripción de lo que sucede. Con esa información podemos reproducir el problema y solucionarlo mucho más rápido. Por lo general respondemos en 48 horas. Si tu consulta es sobre derechos de autor, usa el formulario DMCA dedicado para que llegue al canal correcto."
+            ]
+          ]
+        }
+      ],
+      "responsible": "TiktMeta facilita la descarga de contenido público de TikTok. Los usuarios son responsables de cumplir con las leyes de derechos de autor y los términos de servicio de TikTok. Recomendamos usar el contenido descargado para uso personal, dar crédito al creador original al compartir, o solicitar permiso para uso comercial. No promovemos la infracción de derechos de autor.",
+      "cta": {
+        "title": "¿Preguntas respondidas? Descarga tu primer video",
+        "text": "Sin registro, nada que instalar y sin marca de agua. Pega el enlace y ya está.",
+        "label": "Ir al descargador"
+      }
+    },
+    "privacy-policy": {
+      "subtitle": "Última actualización: 27 de noviembre de 2026",
+      "intro": "En TiktMeta, la privacidad de nuestros visitantes es una prioridad. Esta Política de Privacidad describe en detalle qué información recopilamos, cómo la usamos, con quién la compartimos y qué derechos tienes sobre tus datos personales.",
+      "sections": [
+        {
+          "h": "1. Responsable del tratamiento",
+          "p": "El responsable de los datos personales recopilados a través de este sitio web es TiktMeta, un servicio independiente operado desde la República Dominicana. Para cualquier consulta relacionada con la privacidad, puedes contactarnos a través de nuestra página de contacto. Nos esforzamos por responder a cada solicitud legítima dentro de los 30 días."
+        },
+        {
+          "h": "2. Información que proporcionas voluntariamente",
+          "p": "TiktMeta fue diseñada con la privacidad como principio fundamental. No requerimos registro de cuenta ni pedimos datos personales para usar la herramienta de descarga. La única información que proporcionas voluntariamente es lo que eliges enviarnos a través del formulario de contacto: tu nombre, dirección de correo electrónico y el contenido de tu mensaje. Esta información se usa únicamente para responder a tu consulta y no se añade a ninguna lista de marketing."
+        },
+        {
+          "h": "3. Información recopilada automáticamente",
+          "p": "Nuestros servidores registran automáticamente cierta información técnica cuando visitas el sitio, incluida tu dirección IP, tipo y versión del navegador, sistema operativo, páginas visitadas, fecha y hora de acceso, y la URL de referencia. Estos datos se usan para analizar tendencias, mantener el servicio seguro, auditar el límite de tasa de solicitudes y rastrear actividad ilegal para que podamos bloquear a los infractores y cooperar con las autoridades.\n\nCuando usas la herramienta de descarga, procesamos temporalmente la URL del video de TikTok que proporcionas. Esta URL no se almacena permanentemente ni se vincula a tu identidad. El procesamiento ocurre en tiempo real y los datos se eliminan inmediatamente después de que se completa la descarga."
+        },
+        {
+          "h": "4. Información que no recopilamos",
+          "p": "Es importante señalar que TiktMeta no almacena videos descargados en sus servidores, no mantiene un historial de tus descargas, no requiere la creación de cuentas de usuario, no recopila datos financieros ni de pago, y no accede a tu cuenta de TikTok ni a tus credenciales. La herramienta funciona completamente a partir de datos públicos, así que no hay inicio de sesión ni perfil de lo que descargas."
+        },
+        {
+          "h": "5. Cookies y tecnologías similares",
+          "p": "TiktMeta usa cookies y tecnologías similares para mejorar tu experiencia de navegación y permitir que los servicios de terceros funcionen. Las categorías principales son:",
+          "steps": [
+            "Esenciales: necesarias para que el sitio funcione, como el registro de tu elección publicitaria y el pase de verificación anti-bot. Estas duran un tiempo limitado, generalmente hasta un año para el registro de consentimiento y alrededor de 30 minutos para el pase de seguridad.",
+            "Seguridad: una verificación anti-bot invisible en la herramienta de descarga que confirma que las búsquedas las hace una persona y no un programa automatizado, establecido por nuestro proveedor de seguridad.",
+            "Analítica: métricas de uso agregadas como vistas de página y tiempos de carga, medidas con análisis amigables con la privacidad que no establecen cookies e identifican a ningún usuario.",
+            "Publicidad: usadas por nuestra red publicitaria para servir y medir anuncios. En Europa, estas solo se cargan si las aceptas en el aviso de cookies."
+          ],
+          "tip": "Puedes cambiar tu elección publicitaria en cualquier momento en la configuración de privacidad en el pie de página de la página, y configurar tu navegador para bloquear o eliminar cookies, aunque esto puede afectar la funcionalidad del sitio. TiktMeta no pide permiso para enviar notificaciones."
+        },
+        {
+          "h": "6. Publicidad de terceros",
+          "p": "TiktMeta está financiada por publicidad que cubre nuestros costos de servidor y dominio. Ningún anuncio es parte del proceso de descarga: los botones de descarga son los que se muestran en los resultados de TiktMeta y nunca requieren interactuar con publicidad. No cargamos ninguna otra red publicitaria.\n\nEn la Unión Europea, el Espacio Económico Europeo, el Reino Unido y Turquía, las cookies publicitarias no se cargan hasta que aceptas el aviso de cookies; si las rechazas, no se carga ningún anuncio. En el resto del mundo siempre se cargan, y allí puedes bloquear las cookies publicitarias en tu navegador o con un bloqueador de anuncios. Nuestro proveedor publicitario puede usar cookies, almacenamiento local e identificadores del navegador para servir anuncios, medir su rendimiento y limitar la frecuencia con la que los ves; cómo procesa esos datos y cómo ejercer tus derechos se explica en su propia política de privacidad."
+        },
+        {
+          "h": "7. Cómo usamos tu información",
+          "p": "La información que recopilamos se usa exclusivamente para proporcionar y mantener el servicio de descarga, responder a tus consultas y solicitudes de soporte, analizar el uso del sitio para mejorar la experiencia, detectar y abordar problemas técnicos y de seguridad, cumplir con obligaciones legales aplicables y mostrar publicidad. No usamos tus datos para crear un perfil personal tuyo."
+        },
+        {
+          "h": "8. Base legal para el procesamiento (GDPR)",
+          "p": "Si resides en la Unión Europea, las bases legales sobre las cuales procesamos tus datos son el interés legítimo para los datos técnicos recopilados automáticamente, como los registros del servidor, la protección contra el abuso y las métricas agregadas sin cookies, que usamos para mantener y proteger el servicio; el consentimiento para cookies e identificadores publicitarios, que en Europa solo se cargan después de que aceptas y que puedes retirar en cualquier momento; y la ejecución de un acuerdo cuando nos contactas, para que podamos responder a tu solicitud."
+        },
+        {
+          "h": "9. Compartir información con terceros",
+          "p": "TiktMeta no vende, alquila ni negocia tu información personal. Solo compartimos información en circunstancias limitadas: con los proveedores de alojamiento e infraestructura necesarios para operar el sitio; con nuestra red publicitaria, que puede recopilar datos de navegación a través de cookies e identificadores para servir y medir anuncios; y con nuestro proveedor de seguridad para la verificación anti-bot invisible, que procesa señales técnicas como tu dirección IP solo con ese propósito.\n\nPara mostrarte una publicación, nuestro servidor consulta la página pública de TikTok y, cuando es necesario, servicios intermediarios, a los que solo enviamos el enlace que buscas. Las imágenes y algunas descargas cargan directamente desde los servidores y redes de entrega de contenido de TikTok, los cuales reciben tu dirección IP como en cualquier visita a TikTok; otras descargas pueden pasar por nuestro servidor, que las retransmite al vuelo sin almacenarlas. También revelaremos información, incluidas direcciones IP y marcas de tiempo, en respuesta a solicitudes legales válidas, y bajo nuestra política de tolerancia cero reportaremos proactivamente cualquier actividad relacionada con material de abuso sexual infantil a las autoridades policiales y a organizaciones como NCMEC."
+        },
+        {
+          "h": "10. Tus derechos (CCPA)",
+          "p": "Si resides en California, la Ley de Privacidad del Consumidor de California te otorga derechos adicionales: el derecho a saber qué información personal recopilamos, usamos y compartimos; el derecho a solicitar la eliminación de tu información personal; el derecho a optar por no participar, señalando que TiktMeta no vende tu información personal pero puedes pedir que tus datos no se usen para publicidad personalizada; y el derecho a la no discriminación, lo que significa que ejercer estos derechos no afectará la calidad del servicio que recibes. Para ejercer estos derechos, contáctanos a través de nuestra página de contacto."
+        },
+        {
+          "h": "11. Seguridad de los datos",
+          "p": "La seguridad de tu información nos importa. Implementamos medidas técnicas y organizativas estándar de la industria, incluido el cifrado HTTPS/TLS en todas las comunicaciones, acceso restringido a los servidores y monitoreo continuo de actividad sospechosa. Sin embargo, ningún método de transmisión por Internet es totalmente seguro, así que no podemos garantizar seguridad absoluta."
+        },
+        {
+          "h": "12. Retención de datos",
+          "p": "Conservamos los datos personales solo el tiempo necesario para cumplir con los propósitos para los cuales se recopilaron. Los datos de contacto se mantienen hasta que se resuelve tu consulta y por un breve período después para referencia. Los registros de datos se mantienen por un máximo de 90 días y luego se eliminan automáticamente. Las URL de descarga no se almacenan; se procesan en tiempo real y se eliminan inmediatamente."
+        },
+        {
+          "h": "13. Tus derechos (GDPR)",
+          "p": "Si eres residente de la Unión Europea o del Espacio Económico Europeo, tienes el derecho de acceso para solicitar una copia de los datos que tenemos sobre ti, el derecho de rectificación de datos inexactos o incompletos, el derecho de supresión cuando ya no sean necesarios, el derecho a la portabilidad de los datos en un formato estructurado y legible por máquina, el derecho a objetar el procesamiento en ciertas circunstancias, y el derecho a solicitar la restricción del procesamiento en ciertos casos. Para ejercer cualquiera de estos derechos, contáctanos a través de nuestra página de contacto; responderemos dentro de los 30 días. También tienes el derecho de presentar una queja ante la autoridad de protección de datos competente en tu país."
+        },
+        {
+          "h": "14. Privacidad de menores",
+          "p": "El Servicio está destinado exclusivamente a personas mayores de 18 años, o la edad de mayoría en su país. No recopilamos a sabiendas información personal de menores de 18 años. Si eres padre o tutor y descubres que un menor nos ha proporcionado datos personales, contáctanos y eliminaremos esa información inmediatamente."
+        },
+        {
+          "h": "15. Transferencias internacionales de datos",
+          "p": "Nuestros proveedores de infraestructura, incluidos el alojamiento de servidores y el análisis amigable con la privacidad, pueden procesar datos en la Unión Europea y los Estados Unidos. Si accedes al Servicio desde otra región, tus datos pueden transferirse y procesarse en países con leyes de protección de datos diferentes a las de tu país de residencia. Al usar el Servicio, consientes esta transferencia, e implementamos salvaguardas contractuales estándar para garantizar un nivel adecuado de protección."
+        },
+        {
+          "h": "16. Enlaces a sitios de terceros",
+          "p": "Nuestro sitio puede contener enlaces a otros sitios web que no operamos, incluidos TikTok, redes sociales y servicios publicitarios. No tenemos control sobre el contenido o las prácticas de privacidad de esos sitios, y te recomendamos revisar la política de privacidad de cada sitio que visites. TiktMeta no es responsable del contenido, las políticas de privacidad o las prácticas de sitios web de terceros."
+        },
+        {
+          "h": "17. Cambios a esta Política de Privacidad",
+          "p": "Nos reservamos el derecho de actualizar esta Política de Privacidad en cualquier momento. Cualquier cambio se publicará en esta página con una fecha de última actualización revisada. Te animamos a revisar esta política periódicamente para mantenerte informado sobre cómo protegemos tu información. El uso continuado del Servicio después de que se publiquen cambios constituye tu aceptación de la política revisada."
+        },
+        {
+          "h": "18. Consentimiento",
+          "p": "Al usar nuestro sitio web, aceptas esta Política de Privacidad y consientes el procesamiento de la información como se describe en este documento. Si no estás de acuerdo con esta política, no uses el Servicio."
+        },
+        {
+          "h": "¿Preguntas sobre privacidad?",
+          "p": "Si tienes alguna pregunta o inquietud sobre esta Política de Privacidad o sobre cómo se manejan tus datos personales, contáctanos a través de nuestra página de contacto y con gusto te ayudaremos."
+        }
+      ],
+      "cta": {
+        "title": "¿Preguntas sobre privacidad?",
+        "text": "Lee la política completa arriba, o contáctanos a través de nuestra página de contacto y responderemos dentro de 30 días.",
+        "label": "Ir al descargador"
+      }
+    },
+    "terms-of-service": {
+      "subtitle": "Última actualización: 27 de noviembre de 2026",
+      "intro": "Bienvenido a TiktMeta. Al acceder y usar nuestro sitio web y sus servicios asociados (el \"Servicio\"), aceptas quedar sujeto a estos Términos de Servicio. Si no estás de acuerdo con alguna parte de ellos, no uses el Servicio.",
+      "sections": [
+        {
+          "h": "1. Elegibilidad",
+          "p": "Para usar el Servicio debes tener al menos 18 años, o la edad de mayoría en tu país. El Servicio no está disponible donde su uso esté prohibido por la ley. Al aceptar estos términos, declaras que cumples con este requisito y que tienes capacidad legal para celebrar este acuerdo."
+        },
+        {
+          "h": "2. Descripción del Servicio",
+          "p": "El Servicio es una herramienta web gratuita que permite a los usuarios descargar videos y extraer audio de la plataforma de TikTok. El Servicio actúa como intermediario técnico: procesa enlaces públicos de TikTok y devuelve el archivo multimedia sin agregar marcas de agua. TiktMeta no aloja, almacena ni redistribuye contenido en sus propios servidores más allá del tiempo necesario para completar la descarga.\n\nEl Servicio se ofrece de forma gratuita, \"tal cual\" y \"según esté disponible\". Nos reservamos el derecho de modificar, suspender o descontinuar cualquier característica en cualquier momento, con o sin previo aviso."
+        },
+        {
+          "h": "3. Licencia de uso",
+          "p": "Te otorgamos una licencia limitada, no exclusiva, no transferible, revocable para acceder y usar el Servicio únicamente con fines personales y no comerciales. Esta licencia no te permite reproducir, distribuir, modificar o explotar comercialmente el Servicio ni ninguno de sus componentes. Podemos revocar esta licencia en cualquier momento y sin previo aviso si infringes estos términos."
+        },
+        {
+          "h": "4. Uso aceptable",
+          "p": "Al usar TiktMeta, aceptas hacerlo de manera responsable y en cumplimiento de la ley. Aceptas que:",
+          "steps": [
+            "Usarás el contenido descargado únicamente para uso personal y no comercial, a menos que tengas autorización expresa del titular de los derechos.",
+            "Es tu responsabilidad verificar que tienes los derechos necesarios para descargar y usar cualquier contenido obtenido a través de TiktMeta.",
+            "No redistribuirás, revenderás ni usarás el contenido descargado de ninguna manera que infrinja los derechos de terceros.",
+            "No usarás el Servicio para fines ilegales, fraudulentos o maliciosos.",
+            "No interferirás con el funcionamiento del Servicio, incluyendo mediante bots, rastreadores, scripts automatizados o cualquier método que coloque una carga excesiva en nuestra infraestructura."
+          ]
+        },
+        {
+          "h": "5. Conducta del usuario y política de tolerancia cero",
+          "p": "Lo siguiente está estrictamente y expresamente prohibido:",
+          "steps": [
+            "Tolerancia cero para el material de abuso sexual infantil: usar el Servicio para descargar, procesar, ver o distribuir cualquier contenido que sexualice o explote a menores está absolutamente prohibido. TiktMeta no aprueba, facilita ni participa en tales actos bajo ninguna circunstancia.",
+            "Usar el Servicio para descargar contenido protegido con el propósito de infringir derechos de autor.",
+            "Crear servicios competidores, réplicas o derivados usando nuestra infraestructura o código.",
+            "Eludir, deshabilitar o interferir con medidas de seguridad, límites de uso o cualquier restricción técnica del Servicio.",
+            "Enviar solicitudes automatizadas masivas, incluyendo scraping, minería de datos o generación de tráfico artificial.",
+            "Suplantar a otros, manipular identificadores o falsificar el origen de las solicitudes.",
+            "Introducir virus, malware o cualquier código diseñado para interrumpir, dañar o limitar la funcionalidad del Servicio o de terceros.",
+            "Usar el Servicio para acosar, amenazar o dañar a otros usuarios o terceros."
+          ],
+          "tip": "Aviso legal y cooperación con las autoridades: nos reservamos el derecho de monitorear el Servicio, registrar direcciones IP y analizar la actividad para detectar usos prohibidos. Si detectamos descargas de contenido que involucre a menores en situaciones ilegales, TiktMeta bloqueará permanentemente el acceso del infractor y cooperará proporcionando registros, direcciones IP y marcas de tiempo a las autoridades policiales competentes y a organizaciones internacionales para el procesamiento penal."
+        },
+        {
+          "h": "6. Propiedad intelectual",
+          "p": "Todo el contenido del sitio web de TiktMeta, incluido el diseño, logotipos, texto, gráficos, código fuente, interfaces y la marca TiktMeta, es propiedad exclusiva de TiktMeta y está protegido por las leyes de propiedad intelectual. Su reproducción, modificación o uso no autorizado está prohibido.\n\nLos videos descargados a través del Servicio pertenecen a sus respectivos creadores o titulares de derechos. TiktMeta no reclama propiedad sobre ese contenido. TikTok y su logotipo son marcas registradas de ByteDance Ltd. TiktMeta no está afiliado, patrocinado ni asociado con TikTok o ByteDance."
+        },
+        {
+          "h": "7. Política de derechos de autor (DMCA)",
+          "p": "TiktMeta respeta los derechos de propiedad intelectual de terceros y cumple con la Ley de Derechos de Autor del Milenio Digital (DMCA). Si crees que tu contenido se está distribuyendo sin autorización a través del Servicio, consulta nuestra página DMCA para presentar un aviso de infracción. Atendemos los avisos válidos en un máximo de 48 horas hábiles."
+        },
+        {
+          "h": "8. Limitación de responsabilidad",
+          "p": "El Servicio se proporciona \"TAL CUAL\" y \"SEGÚN ESTÉ DISPONIBLE\", sin garantías de ningún tipo, expresas o implícitas, incluidas entre otras garantías de comercialización, idoneidad para un propósito particular y no infracción. No garantizamos que el Servicio sea ininterrumpido, libre de errores o seguro. En ningún caso TiktMeta será responsable de:",
+          "steps": [
+            "Daños directos, indirectos, incidentales, especiales o consecuentes que surjan del uso, o la incapacidad de usar, el Servicio.",
+            "La precisión, integridad o utilidad del contenido procesado.",
+            "Interrupciones, errores, virus o elementos dañinos que puedan afectar tu dispositivo.",
+            "El contenido de los videos descargados, que es responsabilidad exclusiva de los creadores originales.",
+            "Cómo los usuarios hacen uso del contenido descargado a través del Servicio.",
+            "El contenido, las políticas o las prácticas de sitios web de terceros vinculados desde nuestro sitio."
+          ],
+          "tip": "Tu único recurso por cualquier insatisfacción con el Servicio es dejar de usarlo. En ningún caso nuestra responsabilidad total excederá los 100 USD."
+        },
+        {
+          "h": "9. Indemnización",
+          "p": "Aceptas defender, indemnizar y mantener indemne a TiktMeta, sus propietarios, colaboradores y afiliados de cualquier reclamo, demanda, pérdida o gasto (incluidos honorarios razonables de abogados) que surjan de: (i) tu uso del Servicio, (ii) tu violación de estos Términos, (iii) tu infracción de derechos de terceros, o (iv) cualquier contenido que descargues o compartas usando el Servicio."
+        },
+        {
+          "h": "10. Publicidad y enlaces de terceros",
+          "p": "TiktMeta está respaldada por publicidad. Ningún anuncio es parte del proceso de descarga: los botones de descarga son los que se muestran en los resultados de TiktMeta y nunca requieren interactuar con publicidad. La publicidad puede estar personalizada, y si visitas desde Europa solo se carga si aceptas el aviso, que puedes cambiar en la configuración de privacidad en el pie de página. Consulta nuestra Política de Privacidad para obtener más información sobre cookies y publicidad. No tenemos control sobre el contenido de los anuncios mostrados por terceros."
+        },
+        {
+          "h": "11. Privacidad",
+          "p": "Tu uso del Servicio está sujeto a nuestra Política de Privacidad, que forma parte de estos Términos. Al usar TiktMeta, aceptas las prácticas descritas en esa política."
+        },
+        {
+          "h": "12. Cambios a los Términos",
+          "p": "Podemos modificar estos Términos en cualquier momento. Los cambios se publicarán en esta página con una fecha de última actualización revisada. Es tu responsabilidad revisarlos periódicamente. El uso continuado del Servicio después de cualquier cambio constituye tu aceptación de los nuevos términos."
+        },
+        {
+          "h": "13. Ley aplicable y jurisdicción",
+          "p": "Estos Términos se rigen por las leyes de la República Dominicana. Cualquier disputa se someterá a la jurisdicción exclusiva de sus tribunales competentes. Renuncias expresamente a cualquier objeción basada en foro no conveniente."
+        },
+        {
+          "h": "14. Divisibilidad",
+          "p": "Si alguna disposición de estos Términos se considera inválida o no exigible, las disposiciones restantes permanecerán en pleno vigor y efecto."
+        },
+        {
+          "h": "15. Acuerdo completo",
+          "p": "Estos Términos constituyen el acuerdo completo entre tú y TiktMeta con respecto al uso del Servicio y sustituyen cualquier acuerdo previo. Una renuncia a una disposición no constituye una renuncia a cualquier otra."
+        },
+        {
+          "h": "Contacto",
+          "p": "Si tienes preguntas sobre estos Términos, escríbenos a través de nuestra página de contacto. Nos esforzamos por responder a cada consulta legítima dentro de las 48 horas."
+        }
+      ],
+      "cta": {
+        "title": "¿Preguntas sobre los Términos?",
+        "text": "Lee los términos completos arriba, o contáctanos a través de nuestra página de contacto y con gusto te ayudaremos.",
+        "label": "Ir al descargador"
+      }
+    },
+    "dmca": {
+      "subtitle": "Última actualización: 27 de noviembre de 2026",
+      "intro": "TiktMeta respeta los derechos de propiedad intelectual de terceros y cumple con la Ley de Derechos de Autor del Milenio Digital (DMCA). Esta página explica cómo presentar un aviso de infracción, cómo respondemos y cómo presentar una contranotificación.",
+      "sections": [
+        {
+          "h": "1. Nuestra política",
+          "p": "TiktMeta respeta los derechos de propiedad intelectual de terceros y cumple con la Ley de Derechos de Autor del Milenio Digital (DMCA). Nuestro servicio actúa como un intermediario técnico: procesa enlaces públicos de TikTok y solo devuelve las direcciones oficiales de los medios desde las cuales tu navegador descarga o muestra el contenido. TiktMeta no aloja, almacena ni retransmite medios en sus propios servidores.\n\nSi eres titular de derechos y crees que nuestro servicio facilita el acceso no autorizado a tu contenido, puedes enviarnos un aviso de infracción siguiendo el procedimiento que se describe a continuación. Tomamos cada aviso válido con seriedad y actuamos con prontitud."
+        },
+        {
+          "h": "2. Cómo presentar un aviso de infracción",
+          "p": "Para presentar un aviso de infracción, escríbenos a través de nuestra página de contacto con el asunto \"Aviso DMCA\". Tu aviso debe incluir:",
+          "steps": [
+            "Identificación de la obra protegida por derechos de autor que afirmas ha sido infringida.",
+            "Identificación del material infractor y su ubicación (URL) en nuestro sitio.",
+            "Tu información de contacto: nombre, dirección, correo electrónico y número de teléfono.",
+            "Una declaración de buena fe de que el uso no está autorizado por el titular de los derechos.",
+            "Una declaración bajo pena de perjurio de que la información en el aviso es precisa y que estás autorizado a actuar en nombre del propietario.",
+            "Tu firma física o electrónica."
+          ]
+        },
+        {
+          "h": "3. Cómo respondemos",
+          "p": "Atenderemos todos los avisos válidos en un máximo de 48 horas hábiles. Al recibir un aviso válido, bloquearemos la publicación en el Servicio para que ya no pueda resolverse ni se ofrezca ninguna descarga.\n\nComo parte de nuestra política de reincidentes, bloquearemos permanentemente el acceso al Servicio, por dirección IP y otros identificadores técnicos, para cualquier persona que acumule tres avisos válidos en un período de seis meses."
+        },
+        {
+          "h": "4. Contranotificación",
+          "p": "Si crees que el material que se eliminó fue retirado por error o identificación errónea, puedes enviar una contranotificación a través de nuestra página de contacto. Debe incluir tu firma, identificación del material eliminado, una declaración bajo pena de perjurio de que actuaste de buena fe y tu información de contacto para que el titular de los derechos pueda responder. Evaluaremos cada contranotificación y restauraremos el material si es apropiado."
+        },
+        {
+          "h": "Contacto",
+          "p": "Para cualquier consulta relacionada con derechos de autor, contáctanos a través de nuestra página de contacto. Nos esforzamos por responder a cada aviso legítimo dentro de las 48 horas hábiles."
+        }
+      ],
+      "cta": {
+        "title": "¿Necesitas presentar un aviso?",
+        "text": "Lee las instrucciones arriba, luego contáctanos a través de nuestra página de contacto con el asunto \"Aviso DMCA\".",
+        "label": "Ir al descargador"
+      }
+    },
+    "cookie-policy": {
+      "subtitle": "Última actualización: 27 de noviembre de 2026",
+      "intro": "Esta Política de Cookies describe las tecnologías de almacenamiento utilizadas por TiktMeta, por qué las usamos y las opciones que tienes para controlarlas. Debe leerse junto con nuestra Política de Privacidad, que cubre cómo manejamos los datos personales en general.",
+      "sections": [
+        {
+          "h": "1. ¿Qué son las cookies?",
+          "p": "Una cookie es un pequeño archivo de texto que un sitio web coloca en tu navegador cuando lo visitas. Su función es permitir que el sitio recuerde algo entre una visita y la siguiente, como una preferencia que seleccionaste o el hecho de que ya pasaste una verificación de seguridad. Las cookies pueden ser de sesión, eliminadas cuando cierras el navegador, o persistentes, mantenidas por un período determinado, y pueden ser de origen propio, establecidas por TiktMeta, o de terceros, establecidas por otro servicio que carga en nuestra página.\n\nJunto con las cookies hay tecnologías similares como localStorage, un área de almacenamiento integrada en el navegador que funciona de manera comparable pero que no se envía al servidor con cada solicitud. En esta política usamos la palabra cookies para referirnos a todas estas tecnologías en conjunto."
+        },
+        {
+          "h": "2. Cómo TiktMeta usa las cookies",
+          "p": "TiktMeta es una herramienta simple: no necesita cuenta, no crea perfiles de usuario y usa solo una cookie técnica de corta duración propia, el pase de verificación anti-bot. La lista a continuación describe todo lo que puede almacenarse en tu dispositivo cuando usas el sitio:",
+          "steps": [
+            "Registro de consentimiento (localStorage, de origen propio): recuerda si aceptaste o rechazaste la publicidad, para no preguntarte de nuevo en cada página. Fuera de Europa, recuerda que ya has visto el aviso de cookies. Duración: 12 meses.",
+            "Pase de verificación (cookie, HttpOnly, de origen propio): una vez que la verificación de seguridad confirma que tu navegador no es un bot, te ahorra repetir la verificación en cada búsqueda. Solo funciona para tu conexión y navegador. Duración: 30 minutos.",
+            "Expiración del pase (localStorage, de origen propio): recuerda cuándo expira ese pase, para que la verificación no se cargue mientras aún es válido. Duración: 30 minutos.",
+            "Verificación de seguridad (de terceros, establecida por nuestro proveedor de seguridad): una verificación anti-bot invisible en la herramienta de descarga que analiza señales técnicas de tu navegador y dispositivo para distinguir a las personas de programas automatizados. Duración: establecida por el proveedor.",
+            "Cookies e identificadores publicitarios (de terceros, varían según la campaña): muestran anuncios, limitan la frecuencia con que ves el mismo, miden el rendimiento y detectan fraude. En Europa solo se almacenan si aceptas. Duración: establecida por el proveedor publicitario.",
+            "Analítica (de terceros): métricas de uso agregadas como vistas de página y tiempos de carga, medidas sin cookies ni identificadores de usuario."
+          ],
+          "tip": "La verificación de seguridad se ejecuta en modo invisible: no te pide nada y solo se usa para proteger la búsqueda contra bots. Nuestros proveedores de seguridad y analítica procesan esos datos de acuerdo con sus propias políticas de privacidad."
+        },
+        {
+          "h": "3. Categorías de cookies",
+          "p": "Agrupamos el almacenamiento que usamos en tres categorías. El almacenamiento esencial es necesario para que el sitio funcione y para protegerlo: el registro de tu elección publicitaria y el pase de verificación anti-bot, creado cuando la verificación de seguridad confirma que tu navegador no es un bot. Estos no requieren tu consentimiento porque son necesarios para respetar tu decisión y mantener el servicio seguro.\n\nEl almacenamiento analítico nos ayuda a entender cómo se usa TiktMeta, como qué páginas reciben más visitas y qué tan rápido carga el sitio. Usamos análisis amigables con la privacidad que funcionan con datos agregados y no establecen cookies ni rastrean usuarios individuales entre sitios web.\n\nEl almacenamiento publicitario lo establece nuestra red publicitaria, que nos permite mostrar anuncios y cubrir nuestros costos de servidor y dominio. Se usa para medir el rendimiento de los anuncios, evitar mostrarte el mismo anuncio demasiadas veces y, según el proveedor, adaptar los anuncios a tus intereses. Si visitas desde Europa, no se carga hasta que aceptas."
+        },
+        {
+          "h": "4. Aviso de consentimiento (Europa)",
+          "p": "Si visitas TiktMeta desde la Unión Europea, el Espacio Económico Europeo, el Reino Unido o Turquía, según la zona horaria de tu dispositivo o el país desde el que te conectas, mostramos un aviso con botones Aceptar y Rechazar de igual prominencia. Hasta que elijas, no se carga ningún anuncio ni se almacena ninguna cookie publicitaria. Simplemente navegar por el sitio no cuenta como consentimiento. En esta política nos referimos a estos países como Europa.\n\nSi aceptas, cargamos publicidad. Si rechazas, no se carga y no te preguntamos de nuevo durante 12 meses. En el resto del mundo los anuncios siempre se cargan y mostramos un aviso informativo único; si no quieres cookies publicitarias, puedes bloquearlas en la configuración de tu navegador o usar un bloqueador de anuncios. Tu elección se almacena en tu navegador y puedes cambiarla cuando quieras con el enlace de Configuración de privacidad en el pie de página. Si retiras el consentimiento, recargamos la página para que los anuncios dejen de cargarse, y cualquier cookie ya almacenada puede eliminarse desde la configuración de tu navegador."
+        },
+        {
+          "h": "5. Tu consentimiento y cómo cambiarlo",
+          "p": "TiktMeta no pide permiso para mostrarte notificaciones. Si concediste ese permiso antes, puedes revocarlo en cualquier momento desde la configuración de tu navegador.\n\nPuedes cambiar tu elección publicitaria en cualquier momento desde el enlace de Configuración de privacidad en el pie de página, y eliminar cualquier cookie existente desde la configuración de tu navegador. Base legal: si estás en la Unión Europea, las cookies publicitarias se usan sobre la base de tu consentimiento, mientras que las cookies esenciales se basan en nuestro interés legítimo de proporcionar un servicio seguro y funcional. Donde la ley local requiera información clara y consentimiento previo para cookies no exentas, lo seguimos."
+        },
+        {
+          "h": "6. Gestionar cookies en tu navegador",
+          "p": "Todo navegador moderno te permite ver, bloquear y eliminar cookies desde su configuración. Ten en cuenta que si bloqueas el almacenamiento local de tu navegador, no podremos recordar tu elección y el aviso aparecerá nuevamente en tus visitas desde Europa. Puedes gestionar cookies desde la configuración de Google Chrome, Mozilla Firefox, Apple Safari o Microsoft Edge; cada navegador proporciona instrucciones oficiales para ver, bloquear y eliminar datos del sitio."
+        },
+        {
+          "h": "7. Cookies de terceros y enlaces externos",
+          "p": "El manejo de datos por parte de nuestros proveedores de publicidad y analítica se rige por sus propias políticas de privacidad, sobre las cuales TiktMeta no tiene control. Del mismo modo, nuestro sitio enlaza a páginas externas, incluidas TikTok, redes sociales y recursos de ayuda, que pueden establecer sus propias cookies cuando las visitas. Te animamos a revisar la política de cookies de cualquier sitio al que llegues desde TiktMeta."
+        },
+        {
+          "h": "8. Cambios a esta política",
+          "p": "Podemos actualizar esta Política de Cookies cuando agreguemos nuevos servicios, cuando nuestros proveedores cambien las cookies que usan, o cuando la ley lo requiera. La versión actual siempre se publicará en esta página con su fecha de última actualización. Si los cambios son significativos, te mostraremos el mensaje de consentimiento nuevamente."
+        },
+        {
+          "h": "9. Contacto",
+          "p": "Si tienes alguna pregunta sobre cómo TiktMeta usa las cookies, contáctanos a través de nuestra página de contacto y con gusto te ayudaremos."
+        }
+      ],
+      "cta": {
+        "title": "¿Preguntas sobre cookies?",
+        "text": "Lee la política completa arriba, o contáctanos a través de nuestra página de contacto y responderemos rápidamente.",
+        "label": "Ir al descargador"
+      }
+    }
+  },
+  "faqPage": [
+    [
+      "¿Es gratis descargar videos de TikTok?",
+      "Sí. TiktMeta es 100 % gratis, sin registro ni suscripciones."
+    ],
+    [
+      "¿Necesito instalar una app?",
+      "No. Funciona en cualquier navegador moderno en iPhone, Android, Windows, Mac y Linux."
+    ],
+    [
+      "¿Qué calidad obtengo?",
+      "Lo que subió el creador — nunca volvemos a comprimir ni a escalar."
+    ],
+    [
+      "¿Es seguro y privado?",
+      "No almacenamos nada de lo que descargas; los archivos van directamente de TikTok a tu dispositivo."
+    ],
+    [
+      "¿Puedo descargar videos privados o eliminados?",
+      "No. Solo accedemos al contenido que TikTok sirve públicamente."
+    ]
+  ],
+  "home": {
+    "features": [
+      {
+        "icon": "video",
+        "title": "Sin marca de agua",
+        "text": "Obtienes la versión original del creador — el mismo archivo limpio que TikTok reproduce dentro de la app, no la copia con el logotipo que genera el botón Guardar. Está listo para tu archivo personal o para re-editar tu propio contenido, sin superposición que recortar o cubrir."
+      },
+      {
+        "icon": "zap",
+        "title": "Calidad HD",
+        "text": "El archivo se descarga exactamente como se publicó, sin recompresión. Si el creador subió 1080p, obtienes 1080p; si grabó en 720p, ese es el techo real. Lo que ves en la app es lo que guardas, sin ningún paso intermedio que degrade la imagen."
+      },
+      {
+        "icon": "user-check",
+        "title": "Gratis, sin registro",
+        "text": "Sin cuentas, sin suscripciones, sin cargos por descarga. Guarda tu contenido tantas veces como necesites, siempre gratis. Solo aplicamos una protección ligera contra el abuso que el uso normal nunca nota, para que la herramienta se mantenga rápida y disponible para todos."
+      },
+      {
+        "icon": "globe",
+        "title": "Funciona en todas partes",
+        "text": "iPhone, Android, Windows, Mac, Linux y Chromebook. Cualquier navegador moderno funciona, sin apps ni extensiones que instalar. La misma interfaz cubre todos los dispositivos, así que nunca estás atado a una sola plataforma o sistema operativo."
+      },
+      {
+        "icon": "shield",
+        "title": "Privacidad primero",
+        "text": "No almacenamos nada de lo que descargas. Sin videos, sin historial, sin búsquedas. El archivo viaja directamente de los servidores de TikTok a tu dispositivo, y cuando cierras la pestaña no hay registro de lo que buscaste. Eso protege tu privacidad y hace las descargas más rápidas también."
+      },
+      {
+        "icon": "file-text",
+        "title": "Video a texto",
+        "text": "Pega un enlace y lee lo que se dice en el video, tomado de las subtítulos de TikTok. Copia el texto o descárgalo como TXT, o como SRT con marcas de tiempo para subtítulos. Es una forma rápida de citar, estudiar o hacer un video accesible sin verlo."
+      }
+    ],
+    "guide": {
+      "title": "Guía para descargar videos de TikTok sin marca de agua",
+      "lead": "Todo lo que necesitas saber, en lenguaje sencillo y sin relleno.",
+      "sections": [
+        {
+          "h": "¿Por qué guardar videos de TikTok?",
+          "p": "El caso más común son los propios creadores. Quieren una copia de sus propios videos en calidad original para republicar en Reels o Shorts sin el logotipo de otra plataforma estampado encima, o simplemente mantener una copia de seguridad por si alguna vez pierden el acceso a su cuenta. TikTok no ofrece una forma conveniente de exportar tu propio contenido limpio, y un descargador llena ese vacío.\n\nTambién hay usos cotidianos. Los profesores guardan material para reproducir en clase sin depender del Wi-Fi, la gente recopila recetas, rutinas de ejercicio o tutoriales, y cualquiera que quiera mantener un video de referencia antes de que su autor lo elimine. Esa es toda la idea: pega un enlace, busca, descarga."
+        },
+        {
+          "h": "Descarga sin marca de agua",
+          "p": "Aquí está el detalle que casi nadie explica. Cuando usas el botón Guardar video dentro de la app, TikTok genera una copia con el logotipo y el @nombre de usuario incrustados en la imagen. Pero la versión que se reproduce dentro de la app —la que el creador realmente subió— no lleva esa capa. Un descargador localiza precisamente ese archivo original y lo entrega tal cual: sin reencodificación, sin recorte, nada agregado.\n\nEso es por lo que no tener marca de agua no significa borrar el logotipo con trucos de edición, lo que siempre deja manchas o parches borrosos. Significa que descargas la versión limpia que ya existía en los servidores de TikTok. El video sale listo para editar, archivar o lo que necesites."
+        },
+        {
+          "h": "Funciona en EE. UU., el Reino Unido y en todas partes",
+          "p": "Estados Unidos, Reino Unido, Canadá, Australia, Irlanda, Nueva Zelanda, Filipinas y todos los demás países donde TikTok sirve el contenido. Funciona en tu teléfono (iPhone o Android) o en tu computadora (PC con Windows, Mac o Chromebook). No aplicamos bloqueos geográficos ni límites por región.\n\nLa única excepción es un creador que restringió su video a ciertos países. Esa restricción permanece, porque viene de TikTok, no de nosotros. Todo lo demás está abierto, así que puedes descargar desde donde estés."
+        },
+        {
+          "h": "Cómo funciona bajo el capó",
+          "p": "Sin misterio aquí. Cuando pegas un enlace, la herramienta busca la publicación de la misma manera que lo haría tu navegador y lee los datos que TikTok expone públicamente para que la publicación se reproduzca. Entre esos datos está la dirección del archivo de video original — el mismo que la app transmite cuando ves el TikTok.\n\nLa herramienta te entrega ese archivo tal cual, sin recomprimirlo ni reencodificarlo, lo que explica por qué la calidad es idéntica a la de la app. No procesamos el video; solo te traemos algo que ya era accesible públicamente. Esto también explica los límites: si TikTok no sirve un contenido abiertamente, no podemos entregarlo tampoco."
+        },
+        {
+          "h": "¿Qué calidad obtienes realmente?",
+          "p": "Lo que subió el creador, ni más ni menos. TikTok almacena videos como MP4 con el códec H.264, generalmente en vertical 1080 por 1920 cuando se publican desde un teléfono reciente. La herramienta localiza la mejor versión disponible de ese archivo, y ese es el que descargas, sin pasos intermedios que degraden la imagen.\n\nAhora la parte honesta. Si el creador grabó en 720p, publicó desde una app de terceros, o TikTok recomprimió la subida, no hay una copia en 1080p en ningún servidor. Ningún descargador puede mejorar un video más allá de su original, y cualquiera que prometa eso solo está escalando la imagen, lo que solo infla el tamaño del archivo y lo desenfoca."
+        },
+        {
+          "h": "Lo que no puede hacer",
+          "p": "Videos privados o cuentas privadas: no, y es deliberado, no una limitación técnica que planeemos arreglar. Solo accedemos a lo que TikTok sirve públicamente sin iniciar sesión. Si un creador restringe su contenido, esa decisión se respeta. El contenido eliminado es lo mismo: si el video ya no está en TikTok, no queda ningún archivo para descargar, porque no guardamos copias de nada.\n\nTambién omitimos restricciones de edad o región colocadas en un video, y no inventamos resolución que el original nunca tuvo. Estos no son errores que sortear; son los límites que mantienen la herramienta honesta y segura."
+        },
+        {
+          "h": "Úsalo de manera responsable",
+          "p": "El contenido que descargas sigue siendo obra de su creador. Si lo compartes, da crédito: incluir su @ en la descripción es un gesto simple que marca la diferencia. Si es para uso comercial — anuncios, cuentas de marca, contenido monetizado — pide permiso primero; la mayoría de los creadores responde a un mensaje directo.\n\nPara uso personal o educativo, descarga con confianza. La herramienta solo funciona con contenido público, y no promovemos la infracción de derechos de autor. Sentido común, eso es todo."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "lead": "Respuestas sobre calidad, privacidad, límites y uso legal.",
+      "items": [
+        [
+          "¿Es legal descargar videos de TikTok?",
+          "La herramienta solo te permite descargar contenido público de TikTok — el mismo contenido que cualquiera puede ver sin iniciar sesión. Guardar un video para uso personal, como verlo sin conexión o mantenerlo como referencia, es una práctica extendida. Lo que puede infringir derechos de autor es republicar el contenido de otra persona como si fuera tuyo o explotarlo comercialmente sin permiso. El consejo siempre es el mismo: uso personal, acredita al autor si compartes y obtén el permiso explícito del creador cuando el uso comercial esté involucrado."
+        ],
+        [
+          "¿Necesito crear una cuenta o instalar algo?",
+          "No. Todo es basado en web y funciona directamente desde tu navegador. No necesitas registrarte, instalar extensiones ni descargar ningún programa. Solo pega el enlace y descarga. Esto mantiene las cosas simples y evita los amplios permisos que algunas apps solicitan."
+        ],
+        [
+          "¿Almacenan mis videos en sus servidores?",
+          "No. El archivo viaja directamente de los servidores de TikTok a tu dispositivo, y ningún video o imagen se almacena en los nuestros. Tampoco mantenemos historial de búsquedas ni descargas, así que cuando cierras la pestaña no hay registro de lo que buscaste. Eso protege tu privacidad y hace las descargas más rápidas también."
+        ],
+        [
+          "¿En qué calidad se descargan los videos?",
+          "En la máxima calidad que existe para ese video, generalmente 1080p si el creador lo subió de esa manera. No re-comprimimos ni escalamos: el archivo que recibes es el mismo que TikTok reproduce en la app. Si el original se publicó en 720p o inferior, esa es la calidad disponible, y ningún descargador puede inventar resolución que un video nunca tuvo."
+        ],
+        [
+          "¿Funciona en EE. UU. y otros países?",
+          "Sí. Funciona sin restricciones en Estados Unidos, Reino Unido, Canadá, Australia y todos los demás países donde TikTok sirve el video públicamente. Se ejecuta en el navegador en iPhone, Android, Windows, Mac y Chromebook, sin bloqueos geográficos ni límites de descarga por región. La única excepción es una restricción por país del propio creador, que proviene de TikTok."
+        ],
+        [
+          "¿Qué hago si la descarga no inicia?",
+          "Primero, verifica que el enlace apunte a una publicación específica, no a un perfil, y que el video sea público. En iPhone, usa Safari, ya que es el navegador que maneja las descargas en iOS. Si tu navegador advirtió que bloqueó una descarga automática, permítelo desde el aviso junto a la barra de direcciones. Si ninguna de eso funciona, copia el enlace nuevamente desde el botón Compartir de TikTok e intenta una vez más; los enlaces cortos vm.tiktok.com y vt.tiktok.com también funcionan."
+        ],
+        [
+          "¿Por qué a veces un video solo está disponible con marca de agua?",
+          "Porque en algunos casos TikTok solo expone públicamente la copia con el logotipo de un video en particular. Puede suceder con ciertos videos antiguos, con restricciones que el creador activó, o con cambios ocasionales en cómo TikTok sirve sus archivos. Cuando eso sucede, la herramienta ofrece la mejor versión que realmente existe en ese momento, en lugar de intentar borrar el logotipo con edición, lo que siempre degrada la imagen. A veces se resuelve por sí solo si copias el enlace nuevamente desde la app o intentas después."
+        ],
+        [
+          "¿Funciona con videos privados o cuentas privadas?",
+          "No, y es una decisión deliberada, no una brecha técnica que planeemos corregir. La herramienta solo accede a lo que TikTok sirve públicamente sin iniciar sesión. Si un creador configuró su cuenta como privada o limitó un video solo para amigos, esa configuración de privacidad se respeta. Lo mismo ocurre con los videos eliminados: como no guardamos copias de nada, si el contenido ya no está en TikTok, no hay nada para descargar."
+        ]
+      ]
+    },
+    "responsible": "La herramienta facilita la descarga de contenido público de TikTok. Los usuarios son responsables de cumplir con las leyes de derechos de autor y los términos de servicio de TikTok. Recomendamos usar el contenido descargado para uso personal, dar crédito al creador original, o solicitar permiso para uso comercial. No promovemos la infracción de derechos de autor.",
+    "featuresTitle": "¿Por qué elegir TiktMeta?"
+  },
+  "toolPage": {
+    "features": [
+      {
+        "icon": "zap",
+        "label": "Calidad original",
+        "text": "El archivo tal como se publicó, sin reencodificación."
+      },
+      {
+        "icon": "video",
+        "label": "Sin marca de agua",
+        "text": "La subida limpia del creador, sin el logotipo ni @nombre de usuario."
+      },
+      {
+        "icon": "user-check",
+        "label": "Gratis y sin registro",
+        "text": "Sin cuentas, sin suscripciones, sin cargos por descarga."
+      },
+      {
+        "icon": "globe",
+        "label": "Funciona en todas partes",
+        "text": "Cualquier navegador moderno en iPhone, Android, PC, Mac y Chromebook."
+      }
+    ],
+    "compat": {
+      "title": "Compatibilidad",
+      "lead": "TiktMeta es una herramienta web: funciona en cualquier dispositivo con un navegador moderno. No hay versiones que instalar ni diferencias entre plataformas.",
+      "items": [
+        [
+          "iPhone y iPad",
+          "Safari recomendado"
+        ],
+        [
+          "Android",
+          "Chrome o cualquier navegador"
+        ],
+        [
+          "Windows",
+          "Edge, Chrome o Firefox"
+        ],
+        [
+          "Mac",
+          "Safari o Chrome"
+        ],
+        [
+          "Linux",
+          "Firefox o Chrome"
+        ],
+        [
+          "Tabletas",
+          "Misma experiencia que en móvil"
+        ]
+      ]
+    },
+    "responsible": "TiktMeta facilita la descarga de contenido público de TikTok. Los usuarios son responsables de cumplir con las leyes de derechos de autor y los términos de servicio de TikTok. Recomendamos usar el contenido descargado para uso personal, dar crédito al creador original, o solicitar permiso para uso comercial. No promovemos la infracción de derechos de autor."
+  },
+  "toolTitles": {
+    "tiktok-video-downloader": "Descargador de videos de TikTok",
+    "tiktok-hd-downloader": "Descargador de TikTok en HD",
+    "tiktok-4k-downloader": "Descargador de TikTok en 4K",
+    "tiktok-no-watermark-downloader": "Descargador de TikTok sin marca de agua",
+    "tiktok-watermark-remover": "Removedor de marca de agua de TikTok",
+    "tiktok-bulk-downloader": "Descargador masivo de TikTok",
+    "tiktok-playlist-downloader": "Descargador de listas de reproducción de TikTok",
+    "tiktok-favorites-downloader": "Descargador de favoritos de TikTok",
+    "tiktok-private-video-downloader": "Descargador de videos privados de TikTok",
+    "tiktok-long-video-downloader": "Descargador de videos largos de TikTok",
+    "tiktok-live-video-downloader": "Descargador de videos en vivo de TikTok",
+    "tiktok-duet-downloader": "Descargador de duetos de TikTok",
+    "tiktok-to-mp4": "TikTok a MP4",
+    "tiktok-to-mp3": "TikTok a MP3",
+    "tiktok-to-gif": "TikTok a GIF",
+    "tiktok-to-wav": "TikTok a WAV",
+    "tiktok-to-webm": "TikTok a WebM",
+    "tiktok-to-jpg": "TikTok a JPG",
+    "tiktok-to-png": "TikTok a PNG",
+    "tiktok-to-reels-converter": "Convertidor de TikTok a Reels",
+    "tiktok-to-shorts-converter": "Convertidor de TikTok a Shorts",
+    "tiktok-to-whatsapp-status": "TikTok a Estado de WhatsApp",
+    "tiktok-photo-downloader": "Descargador de fotos de TikTok",
+    "tiktok-slideshow-downloader": "Descargador de presentaciones de diapositivas de TikTok",
+    "tiktok-story-downloader": "Descargador de historias de TikTok",
+    "tiktok-live-photo-downloader": "Descargador de fotos en vivo de TikTok",
+    "tiktok-thumbnail-downloader": "Descargador de miniaturas de TikTok",
+    "tiktok-carousel-downloader": "Descargador de carruseles de TikTok",
+    "tiktok-profile-picture-downloader": "Descargador de fotos de perfil de TikTok",
+    "tiktok-wallpaper-downloader": "Descargador de fondos de pantalla de TikTok",
+    "tiktok-sound-downloader": "Descargador de sonidos de TikTok",
+    "tiktok-music-downloader": "Descargador de música de TikTok",
+    "tiktok-audio-extractor": "Extraedor de audio de TikTok",
+    "tiktok-sound-as-ringtone": "Sonido de TikTok como tono de llamada",
+    "tiktok-voice-downloader": "Descargador de voces de TikTok",
+    "tiktok-original-sound-downloader": "Descargador de sonidos originales de TikTok",
+    "tiktok-trending-sound-finder": "Buscador de sonidos de tendencia de TikTok",
+    "tiktok-podcast-downloader": "Descargador de podcasts de TikTok",
+    "tiktok-caption-downloader": "Descargador de pies de foto de TikTok",
+    "tiktok-transcript-generator": "Generador de transcripciones de TikTok",
+    "tiktok-video-to-text": "TikTok a texto",
+    "tiktok-subtitle-downloader": "Descargador de subtítulos de TikTok",
+    "tiktok-auto-caption-generator": "Generador automático de pies de foto de TikTok",
+    "tiktok-hashtag-generator": "Generador de hashtags de TikTok",
+    "tiktok-bio-generator": "Generador de biografías de TikTok",
+    "tiktok-username-generator": "Generador de nombres de usuario de TikTok",
+    "tiktok-on-iphone": "TikTok en iPhone",
+    "tiktok-on-android": "TikTok en Android",
+    "tiktok-on-pc": "TikTok en PC",
+    "tiktok-on-mac": "TikTok en Mac",
+    "tiktok-on-chromebook": "TikTok en Chromebook",
+    "tiktok-on-ipad": "TikTok en iPad",
+    "tiktok-downloader-app": "App descargadora de TikTok",
+    "tiktok-downloader-api": "API descargadora de TikTok",
+    "tiktok-profile-downloader": "Descargador de perfiles de TikTok",
+    "tiktok-analytics-checker": "Comprobador de analíticas de TikTok",
+    "tiktok-follower-counter": "Contador de seguidores de TikTok",
+    "tiktok-money-calculator": "Calculadora de ganancias de TikTok",
+    "tiktok-video-quality-checker": "Comprobador de calidad de video de TikTok",
+    "tiktok-video-compressor": "Compresor de videos de TikTok",
+    "free-tiktok-downloader": "Descargador de TikTok gratis",
+    "online-tiktok-downloader": "Descargador de TikTok online",
+    "tiktok-downloader-with-watermark": "Descargador de TikTok con marca de agua",
+    "hd-tiktok-downloader-watermark": "Descargador de TikTok HD con marca de agua",
+    "tiktok-username-video-downloader": "Descargador de videos de TikTok por usuario",
+    "tiktok-video-downloader-apk": "Descargador de videos de TikTok APK",
+    "no-watermark-tiktok-apk": "TikTok sin marca de agua APK"
+  },
+  "blogTitles": {
+    "how-to-download-tiktok-without-watermark": "Cómo descargar TikTok sin marca de agua",
+    "how-to-download-tiktok-videos-on-iphone": "Cómo descargar videos de TikTok en iPhone",
+    "how-to-download-tiktok-videos-on-android": "Cómo descargar videos de TikTok en Android",
+    "how-to-download-tiktok-videos-on-pc": "Cómo descargar videos de TikTok en PC",
+    "how-to-download-tiktok-photos": "Cómo descargar fotos de TikTok",
+    "how-to-download-tiktok-stories": "Cómo descargar historias de TikTok",
+    "how-to-download-tiktok-slideshow": "Cómo descargar presentaciones de diapositivas de TikTok",
+    "how-to-download-tiktok-live-photos": "Cómo descargar fotos en vivo de TikTok",
+    "how-to-download-tiktok-in-hd": "Cómo descargar TikTok en HD",
+    "how-to-download-tiktok-in-4k": "Cómo descargar TikTok en 4K",
+    "how-to-convert-tiktok-to-mp3": "Cómo convertir TikTok a MP3",
+    "how-to-convert-tiktok-to-mp4": "Cómo convertir TikTok a MP4",
+    "how-to-save-tiktok-without-posting": "Cómo guardar TikTok sin publicar",
+    "how-to-download-your-own-tiktok-videos": "Cómo descargar tus propios videos de TikTok",
+    "how-to-download-private-tiktok-videos": "Cómo descargar videos privados de TikTok",
+    "how-to-go-live-on-tiktok": "Cómo ir en vivo en TikTok",
+    "how-to-get-more-views-on-tiktok": "Cómo obtener más vistas en TikTok",
+    "how-to-get-more-followers-on-tiktok": "Cómo obtener más seguidores en TikTok",
+    "how-to-make-money-on-tiktok": "Cómo ganar dinero en TikTok",
+    "how-to-use-tiktok-without-account": "Cómo usar TikTok sin cuenta",
+    "how-to-remove-tiktok-watermark": "Cómo eliminar la marca de agua de TikTok",
+    "how-to-repost-tiktok-on-reels": "Cómo republicar TikTok en Reels",
+    "how-to-repost-tiktok-on-youtube-shorts": "Cómo republicar TikTok en YouTube Shorts",
+    "how-to-save-tiktok-sound-as-ringtone": "Cómo guardar el sonido de TikTok como tono de llamada",
+    "how-to-set-tiktok-video-as-wallpaper": "Cómo establecer un video de TikTok como fondo de pantalla",
+    "how-to-download-tiktok-profile-picture": "Cómo descargar la foto de perfil de TikTok",
+    "how-to-transcribe-tiktok-video": "Cómo transcribir un video de TikTok",
+    "how-to-download-tiktok-captions": "Cómo descargar pies de foto de TikTok",
+    "how-to-share-tiktok-to-whatsapp-status": "Cómo compartir TikTok en el estado de WhatsApp",
+    "best-time-to-post-on-tiktok": "Mejor hora para publicar en TikTok",
+    "is-it-legal-to-download-tiktok-videos": "¿Es legal descargar videos de TikTok?",
+    "is-tiktok-downloader-safe": "¿Es seguro el descargador de TikTok?",
+    "why-tiktok-download-fails": "Por qué fallan las descargas de TikTok",
+    "what-quality-do-you-get-from-tiktok": "¿Qué calidad obtienes de TikTok?",
+    "tiktok-mp4-vs-mp3-difference": "TikTok MP4 vs MP3: diferencia",
+    "tiktok-hd-vs-4k-vs-hdr": "TikTok HD vs 4K vs HDR",
+    "why-tiktok-video-has-no-sound-after-download": "Por qué un video de TikTok no tiene sonido después de descargar",
+    "why-tiktok-video-is-blurry-after-download": "Por qué un video de TikTok está borroso después de descargar",
+    "can-you-download-deleted-tiktok-videos": "¿Se pueden descargar videos eliminados de TikTok?",
+    "can-you-download-tiktok-without-app": "¿Se puede descargar TikTok sin app?",
+    "tiktok-downloader-vs-screen-recording": "Descargador de TikTok vs grabación de pantalla",
+    "best-tiktok-downloader-in-2026": "Mejor descargador de TikTok en 2026",
+    "tiksnap-vs-tiktmeta-comparison": "TikSnap vs TiktMeta: comparación",
+    "snaptik-vs-tiktmeta-comparison": "Snaptik vs TiktMeta: comparación",
+    "tiktok-copyright-rules-you-must-know": "Reglas de derechos de autor de TikTok que debes saber",
+    "how-to-give-credit-to-tiktok-creator": "Cómo dar crédito al creador de TikTok",
+    "how-to-use-downloaded-tiktok-for-school": "Cómo usar TikTok descargado para la escuela",
+    "how-to-use-downloaded-tiktok-for-business": "Cómo usar TikTok descargado para negocios",
+    "does-tiktok-notify-when-you-download": "¿TikTok notifica cuando descargas?",
+    "how-to-download-tiktok-without-watermark-on-iphone": "Cómo descargar TikTok sin marca de agua en iPhone",
+    "how-to-download-tiktok-videos": "Cómo descargar videos de TikTok",
+    "save-tiktok-to-gallery": "Guardar TikTok en la galería",
+    "tiktok-video-no-download-button": "Video de TikTok sin botón de descarga",
+    "download-private-tiktok-videos": "Descargar videos privados de TikTok",
+    "download-all-tiktok-videos": "Descargar todos los videos de TikTok",
+    "is-downloading-tiktok-videos-safe-legal": "¿Es seguro y legal descargar videos de TikTok?",
+    "how-to-upload-tiktok-in-1080p": "Cómo subir TikTok en 1080p",
+    "1080p-vs-4k-tiktok": "1080p vs 4K para TikTok",
+    "fix-blurry-tiktok-videos": "Cómo arreglar videos borrosos de TikTok",
+    "tiktok-upload-quality-settings": "Ajustes de calidad de subida de TikTok",
+    "top-10-tiktok-downloaders-2026": "Top 10 descargadores de TikTok en 2026",
+    "tiktmeta-vs-snaptik": "TiktMeta vs SnapTik",
+    "tiktmeta-vs-ssstik": "TiktMeta vs SSSTik",
+    "tiktmeta-vs-savefrom": "TiktMeta vs SaveFrom",
+    "browser-vs-apk-tiktok-downloader": "Navegador vs APK para descargar TikTok",
+    "alternative-for-snaptik": "Mejor alternativa a SnapTik: TiktMeta",
+    "alternative-for-tiksnap": "Mejor alternativa a TikSnap: TiktMeta",
+    "alternative-for-savefrom": "Mejor alternativa a SaveFrom: TiktMeta",
+    "alternative-for-ssstik": "Mejor alternativa a SSSTik: TiktMeta",
+    "alternative-for-tikmate": "Mejor alternativa a TikMate: TiktMeta",
+    "alternative-for-trendsee": "Mejor alternativa a TrendSee: TiktMeta"
+  },
+  "toolSlugs": {
+    "tiktok-video-downloader": "descargar-tiktok",
+    "tiktok-hd-downloader": "descargar-tiktok-hd",
+    "tiktok-4k-downloader": "descargar-tiktok-4k",
+    "tiktok-no-watermark-downloader": "descargar-tiktok-sin-marca",
+    "tiktok-watermark-remover": "quitar-marca-tiktok",
+    "tiktok-bulk-downloader": "descarga-masiva-tiktok",
+    "tiktok-playlist-downloader": "descargar-tiktok-lista",
+    "tiktok-favorites-downloader": "descargar-favoritos-tiktok",
+    "tiktok-private-video-downloader": "descargar-video-privado-tiktok",
+    "tiktok-long-video-downloader": "descargar-video-largo-tiktok",
+    "tiktok-live-video-downloader": "descargar-video-en-vivo-tiktok",
+    "tiktok-duet-downloader": "descargar-dueto-tiktok",
+    "tiktok-to-mp4": "tiktok-a-mp4",
+    "tiktok-to-mp3": "tiktok-a-mp3",
+    "tiktok-to-gif": "tiktok-a-gif",
+    "tiktok-to-wav": "tiktok-a-wav",
+    "tiktok-to-webm": "tiktok-a-webm",
+    "tiktok-to-jpg": "tiktok-a-jpg",
+    "tiktok-to-png": "tiktok-a-png",
+    "tiktok-to-reels-converter": "tiktok-a-reels",
+    "tiktok-to-shorts-converter": "tiktok-a-shorts",
+    "tiktok-to-whatsapp-status": "tiktok-a-estado-whatsapp",
+    "tiktok-photo-downloader": "descargar-tiktok-fotos",
+    "tiktok-slideshow-downloader": "descargar-tiktok-carrusel",
+    "tiktok-story-downloader": "descargar-tiktok-historias",
+    "tiktok-live-photo-downloader": "descargar-live-photo-tiktok",
+    "tiktok-thumbnail-downloader": "descargar-miniatura-tiktok",
+    "tiktok-carousel-downloader": "descargar-carrusel-fotos-tiktok",
+    "tiktok-profile-picture-downloader": "foto-perfil-tiktok",
+    "tiktok-wallpaper-downloader": "descargar-papel-pared-tiktok",
+    "tiktok-sound-downloader": "descargar-sonido-tiktok",
+    "tiktok-music-downloader": "descargar-tiktok-musica",
+    "tiktok-audio-extractor": "extraer-audio-tiktok",
+    "tiktok-sound-as-ringtone": "tono-de-llamada-tiktok",
+    "tiktok-voice-downloader": "descargar-voz-tiktok",
+    "tiktok-original-sound-downloader": "descargar-sonido-original-tiktok",
+    "tiktok-trending-sound-finder": "buscar-sonidos-tendencia-tiktok",
+    "tiktok-podcast-downloader": "descargar-podcast-tiktok",
+    "tiktok-caption-downloader": "descargar-tiktok-pie",
+    "tiktok-transcript-generator": "transcribir-tiktok-video",
+    "tiktok-video-to-text": "video-tiktok-a-texto",
+    "tiktok-subtitle-downloader": "descargar-subtitulos-tiktok",
+    "tiktok-auto-caption-generator": "generador-automatico-pie-de-foto",
+    "tiktok-hashtag-generator": "generador-hashtags-tiktok",
+    "tiktok-bio-generator": "generador-bio-tiktok",
+    "tiktok-username-generator": "generador-usuario-tiktok",
+    "tiktok-on-iphone": "tiktok-iphone",
+    "tiktok-on-android": "tiktok-android",
+    "tiktok-on-pc": "tiktok-pc",
+    "tiktok-on-mac": "descargar-tiktok-mac",
+    "tiktok-on-chromebook": "descargar-tiktok-chromebook",
+    "tiktok-on-ipad": "descargar-tiktok-ipad",
+    "tiktok-downloader-app": "app-tiktok",
+    "tiktok-downloader-api": "descargar-tiktok-api",
+    "tiktok-profile-downloader": "descargar-perfil-tiktok",
+    "tiktok-analytics-checker": "analitica-tiktok",
+    "tiktok-follower-counter": "contador-seguidores-tiktok",
+    "tiktok-money-calculator": "calculadora-ganancias-tiktok",
+    "tiktok-video-quality-checker": "calidad-video-tiktok",
+    "tiktok-video-compressor": "compresor-video-tiktok",
+    "free-tiktok-downloader": "descargar-tiktok-gratis",
+    "online-tiktok-downloader": "descargar-tiktok-online",
+    "tiktok-downloader-with-watermark": "descargar-tiktok-con-marca",
+    "hd-tiktok-downloader-watermark": "descargar-tiktok-hd-marca",
+    "tiktok-username-video-downloader": "descargar-tiktok-usuario",
+    "tiktok-video-downloader-apk": "descargar-tiktok-apk",
+    "no-watermark-tiktok-apk": "tiktok-sin-marca-apk"
+  },
+  "blogSlugs": {
+    "how-to-download-tiktok-without-watermark": "como-descargar-tiktok-sin-marca-de-agua",
+    "how-to-download-tiktok-videos-on-iphone": "descargar-tiktok-videos-iphone",
+    "how-to-download-tiktok-videos-on-android": "descargar-tiktok-videos-android",
+    "how-to-download-tiktok-videos-on-pc": "descargar-tiktok-videos-pc",
+    "how-to-download-tiktok-photos": "descargar-fotos-tiktok",
+    "how-to-download-tiktok-stories": "descargar-historias-tiktok",
+    "how-to-download-tiktok-slideshow": "descargar-carrusel-tiktok",
+    "how-to-download-tiktok-live-photos": "fotos-en-vivo-tiktok",
+    "how-to-download-tiktok-in-hd": "descargar-tiktok-en-hd",
+    "how-to-download-tiktok-in-4k": "descargar-tiktok-en-4k",
+    "how-to-convert-tiktok-to-mp3": "convertir-tiktok-a-mp3",
+    "how-to-convert-tiktok-to-mp4": "convertir-tiktok-a-mp4",
+    "how-to-save-tiktok-without-posting": "guardar-sin-publicar-tiktok",
+    "how-to-download-your-own-tiktok-videos": "videos-propios-tiktok",
+    "how-to-download-private-tiktok-videos": "descargar-videos-privados-tiktok",
+    "how-to-go-live-on-tiktok": "hacer-en-vivo-en-tiktok",
+    "how-to-get-more-views-on-tiktok": "mas-vistas-tiktok",
+    "how-to-get-more-followers-on-tiktok": "mas-seguidores-tiktok",
+    "how-to-make-money-on-tiktok": "ganar-dinero-tiktok",
+    "how-to-use-tiktok-without-account": "usar-tiktok-sin-cuenta",
+    "how-to-remove-tiktok-watermark": "quitar-marca-de-agua-tiktok",
+    "how-to-repost-tiktok-on-reels": "republicar-tiktok-en-reels",
+    "how-to-repost-tiktok-on-youtube-shorts": "republicar-tiktok-en-youtube-shorts",
+    "how-to-save-tiktok-sound-as-ringtone": "sonido-tiktok-como-tono-de-llamada",
+    "how-to-set-tiktok-video-as-wallpaper": "poner-video-tiktok-como-fondo-de-pantalla",
+    "how-to-download-tiktok-profile-picture": "descargar-foto-de-perfil-de-tiktok",
+    "how-to-transcribe-tiktok-video": "transcribir-video-de-tiktok",
+    "how-to-download-tiktok-captions": "descargar-pies-de-foto-de-tiktok",
+    "how-to-share-tiktok-to-whatsapp-status": "compartir-tiktok-en-estado-de-whatsapp",
+    "best-time-to-post-on-tiktok": "mejor-hora-publicar-tiktok",
+    "is-it-legal-to-download-tiktok-videos": "es-legal-descargar-videos-de-tiktok",
+    "is-tiktok-downloader-safe": "es-seguro-el-descargador-de-tiktok",
+    "why-tiktok-download-fails": "por-que-fallan-las-descargas-de-tiktok",
+    "what-quality-do-you-get-from-tiktok": "cual-calidad-obtienes-de-tiktok",
+    "tiktok-mp4-vs-mp3-difference": "tiktok-mp4-vs-mp3-diferencia",
+    "tiktok-hd-vs-4k-vs-hdr": "tiktok-hd-vs-4k-vs-hdr",
+    "why-tiktok-video-has-no-sound-after-download": "por-que-un-video-de-tiktok-no-tiene-sonido-despues-de-descargar",
+    "why-tiktok-video-is-blurry-after-download": "por-que-un-video-de-tiktok-esta-borroso-despues-de-descargar",
+    "can-you-download-deleted-tiktok-videos": "se-pueden-descargar-videos-eliminados-de-tiktok",
+    "can-you-download-tiktok-without-app": "se-puede-descargar-tiktok-sin-app",
+    "tiktok-downloader-vs-screen-recording": "descargador-de-tiktok-vs-grabacion-de-pantalla",
+    "best-tiktok-downloader-in-2026": "mejor-descargador-de-tiktok-en-2026",
+    "tiksnap-vs-tiktmeta-comparison": "tiksnap-vs-tiktmeta-comparacion",
+    "snaptik-vs-tiktmeta-comparison": "snaptik-vs-tiktmeta-comparacion",
+    "tiktok-copyright-rules-you-must-know": "reglas-de-derechos-de-autor-de-tiktok-que-debes-saber",
+    "how-to-give-credit-to-tiktok-creator": "como-dar-credito-al-creador-de-tiktok",
+    "how-to-use-downloaded-tiktok-for-school": "como-usar-tiktok-descargado-para-la-escuela",
+    "how-to-use-downloaded-tiktok-for-business": "como-usar-tiktok-descargado-para-negocios",
+    "does-tiktok-notify-when-you-download": "tiktok-notifica-cuando-descargas",
+    "how-to-download-tiktok-without-watermark-on-iphone": "como-descargar-tiktok-sin-marca-de-agua-en-iphone",
+    "how-to-download-tiktok-videos": "como-descargar-videos-de-tiktok",
+    "save-tiktok-to-gallery": "guardar-tiktok-galeria",
+    "tiktok-video-no-download-button": "tiktok-video-sin-boton-descarga",
+    "download-private-tiktok-videos": "descargar-videos-privados-tiktok",
+    "download-all-tiktok-videos": "descargar-todos-videos-tiktok",
+    "is-downloading-tiktok-videos-safe-legal": "seguro-legal-descargar-tiktok",
+    "how-to-upload-tiktok-in-1080p": "como-subir-tiktok-1080p",
+    "1080p-vs-4k-tiktok": "1080p-vs-4k-tiktok",
+    "fix-blurry-tiktok-videos": "arreglar-videos-borrosos-tiktok",
+    "tiktok-upload-quality-settings": "ajustes-calidad-subida-tiktok",
+    "top-10-tiktok-downloaders": "top-10-descargadores-tiktok",
+    "tiktmeta-vs-snaptik": "tiktmeta-vs-snaptik",
+    "tiktmeta-vs-ssstik": "tiktmeta-vs-ssstik",
+    "tiktmeta-vs-savefrom": "tiktmeta-vs-savefrom",
+    "browser-vs-apk-tiktok-downloader": "navegador-vs-apk-tiktok",
+    "alternative-for-snaptik": "alternativa-snaptik",
+    "alternative-for-tiksnap": "alternativa-tiksnap",
+    "alternative-for-savefrom": "alternativa-savefrom",
+    "alternative-for-ssstik": "alternativa-ssstik",
+    "alternative-for-tikmate": "alternativa-tikmate",
+    "alternative-for-trendsee": "alternativa-trendsee"
+  },
+  "pageSlugs": {
+    "how-to-use": "como-usar",
+    "about": "acerca-de",
+    "contact": "contacto",
+    "faq": "preguntas",
+    "privacy-policy": "privacidad",
+    "terms-of-service": "terminos",
+    "dmca": "dmca",
+    "cookie-policy": "cookies"
+  }
+}

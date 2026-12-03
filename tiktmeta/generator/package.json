@@ -1,0 +1,12 @@
+{
+  "name": "tiktmeta-static-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs --all",
+    "build:css": "tailwindcss -c tailwind.config.cjs -i ./tailwind.input.css -o ../frontend/assets/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

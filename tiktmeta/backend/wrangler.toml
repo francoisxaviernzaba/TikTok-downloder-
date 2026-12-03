@@ -1,0 +1,22 @@
+name = "tiktmeta-api"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# API-only Worker. Configure secrets with `npx wrangler secret put TIKLIVE_API_KEY`.
+[vars]
+CORS_ORIGINS = "https://tiktmeta.com,https://www.tiktmeta.com"
+
+# Native edge rate limiter shared by all provider-backed endpoints.
+# Change namespace_id to an unused positive integer in your Cloudflare account.
+[[ratelimits]]
+name = "API_RATE_LIMITER"
+namespace_id = "7420168"
+
+[ratelimits.simple]
+limit = 30
+period = 60
+
+# Optional KV response cache. Create a namespace and uncomment/configure:
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "YOUR_KV_NAMESPACE_ID"
