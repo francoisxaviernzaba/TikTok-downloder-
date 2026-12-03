@@ -297,6 +297,7 @@ export const DL_JS = `// TiktMeta downloader: clipboard auto-detect + auto-fetch
   function apiFor(kind){
     if(kind==='user')return '/api/user-info';
     if(kind==='photo')return '/api/download-photo';
+    if(kind==='audio')return '/api/download-music';
     return '/api/post-detail';
   }
   function analyze(){

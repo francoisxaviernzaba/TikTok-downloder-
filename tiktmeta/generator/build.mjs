@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
-import { getContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
+import { localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
 
@@ -233,14 +233,6 @@ async function writeRobotsAndSitemaps(locales) {
     const isRootLevel = ROOT_LEVEL_BLOG_SLUGS.includes(slug);
     const makeUrl = (lc) => {
       const s = slugMap.get(lc) || slug;
-      // Competitor-alternative pages are indexable only where substantive,
-      // page-specific localized copy exists. Thin English fallbacks stay out
-      // of the sitemap until a real translation is supplied.
-      if (isRootLevel) {
-        const item = getContent(lc).blog?.[slug];
-        if (!item || typeof item.intro !== 'string' || item.intro.trim().length < 40 ||
-            !Array.isArray(item.sections) || item.sections.length === 0) return null;
-      }
       return url(isRootLevel ? `/${s}` : `/blog/${s}`, lc);
     };
     blog.push(...buildCanonicalEntries(makeUrl, locales));
