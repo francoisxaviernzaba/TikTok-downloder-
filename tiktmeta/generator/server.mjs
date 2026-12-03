@@ -11,7 +11,7 @@ const HERE = fileURLToPath(new URL('.', import.meta.url));
 const ROOT = normalize(join(HERE, '..', 'frontend') + '/');
 const PORT = Number(process.env.PORT || 5000);
 const TIKLIVE = 'https://api.tikliveapi.com';
-const KEY = process.env.TIKLIVE_API_KEY || 'b7105ebbe6bb1b80de31042f9629f9b0';
+const KEY = process.env.TIKLIVE_API_KEY || '';
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -42,16 +42,26 @@ function isTikTokUrl(input) {
 }
 
 async function tiklive(path, params) {
+  if (!KEY) throw new Error('Provider credentials are not configured');
   const qs = new URLSearchParams(params).toString();
-  const r = await fetch(`${TIKLIVE}${path}?${qs}`, {
-    method: 'GET',
-    headers: { 'X-Api-Key': KEY, Accept: 'application/json' },
-  });
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+  let r;
+  try {
+    r = await fetch(`${TIKLIVE}${path}?${qs}`, {
+      method: 'GET',
+      headers: { 'X-Api-Key': KEY, Accept: 'application/json' },
+      signal: controller.signal,
+      redirect: 'error',
+    });
+  } finally {
+    clearTimeout(timeout);
+  }
   const text = await r.text();
   let data;
   try { data = text ? JSON.parse(text) : {}; }
   catch { throw new Error(`Upstream returned non-JSON (${r.status})`); }
-  if (!r.ok || (data && data.message)) throw new Error((data && data.message) || `Upstream ${r.status}`);
+  if (!r.ok || (data && data.message)) throw new Error('Provider request failed');
   return data;
 }
 
@@ -66,7 +76,10 @@ async function handleApi(req, res, pathname) {
   }
   if (req.method !== 'POST') return json(res, { ok: false, error: 'Method not allowed' }, 405);
   let body = '';
-  for await (const chunk of req) body += chunk;
+  for await (const chunk of req) {
+    body += chunk;
+    if (Buffer.byteLength(body) > 16 * 1024) return json(res, { ok: false, error: 'Request body is too large' }, 413);
+  }
   let url;
   try { url = JSON.parse(body || '{}').url; }
   catch { return json(res, { ok: false, error: 'Invalid JSON body' }, 400); }
@@ -112,8 +125,10 @@ createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, 'http://x').pathname);
 
     if (req.method === 'OPTIONS') {
+      const allowed = new Set(String(process.env.CORS_ORIGINS || 'http://localhost:5000,http://127.0.0.1:5000').split(',').map((v) => v.trim()).filter(Boolean));
+      const origin = req.headers.origin;
       res.writeHead(204, {
-        'Access-Control-Allow-Origin': '*',
+        ...(origin && allowed.has(origin) ? { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' } : {}),
         'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
         'Access-Control-Allow-Headers': 'Content-Type',
       });
