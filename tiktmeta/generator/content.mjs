@@ -48,6 +48,12 @@ function deepMerge(base, over) {
 const BASE = load('en');
 const ITEMS_EN = loadItems('en-');
 
+export function getLocaleContent(locale) {
+  // Return only the requested locale's own file (without English fallback).
+  // Use this for deciding whether a translated route really exists.
+  return locale === 'en' ? deepMerge(BASE, ITEMS_EN) : load(locale);
+}
+
 export function getContent(locale) {
   if (locale === 'en') return deepMerge(BASE, ITEMS_EN);
   return deepMerge(BASE, load(locale));
