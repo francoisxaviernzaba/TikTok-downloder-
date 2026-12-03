@@ -295,8 +295,12 @@ async function writeRobotsAndSitemaps(locales) {
   Referrer-Policy: strict-origin-when-cross-origin
 /404.html
   Cache-Control: public, max-age=0, must-revalidate
-/assets/*
+/assets/js/*
   Cache-Control: public, max-age=31536000, immutable
+/assets/img/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/assets/css/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
 /sitemap.xml
