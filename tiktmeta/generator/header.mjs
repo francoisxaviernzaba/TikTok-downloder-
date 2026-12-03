@@ -97,13 +97,15 @@ export function renderHeader(locale, route) {
     const blog = localizedBlog(locale).find((item) => currentPath === '/blog/' + item.urlSlug || currentPath === '/' + item.urlSlug);
     if (blog) {
       const translated = localizedBlog(target).find((item) => item.slug === blog.slug);
-      const targetContent = getLocaleContent(target);\n      if (!targetContent.blogTitles?.[blog.slug] || !Array.isArray(targetContent.blogBody?.sections) || !translated) return lp(target, '/blog');
+      const targetContent = getLocaleContent(target);
+      if (!targetContent.blogTitles?.[blog.slug] || !Array.isArray(targetContent.blogBody?.sections) || !translated) return lp(target, '/blog');
       return lp(target, (ROOT_LEVEL_BLOG_SLUGS.has(blog.slug) ? '/' : '/blog/') + translated.urlSlug);
     }
     const page = localizedPages(locale).find((item) => currentPath === '/' + item.urlSlug);
     if (page) {
       const translated = localizedPages(target).find((item) => item.slug === page.slug);
-      if (!getLocaleContent(target).pageBody?.[page.key]?.intro && !getLocaleContent(target).pageBody?.[page.key]?.sections?.length) return lp(target, '/');\n      if (!translated) return lp(target, '/');
+      if (!getLocaleContent(target).pageBody?.[page.key]?.intro && !getLocaleContent(target).pageBody?.[page.key]?.sections?.length) return lp(target, '/');
+      if (!translated) return lp(target, '/');
       return lp(target, '/' + translated.urlSlug);
     }
     return lp(target, '/');
