@@ -3,7 +3,7 @@
 // Requires Tailwind CDN script in <head> (added in templates.mjs head()).
 
 import { LOCALES, DEFAULT_LOCALE, lp } from './i18n.mjs';
-import { getContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
+import { getContent, getLocaleContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
 const SITE = 'TiktMeta';
@@ -91,19 +91,19 @@ export function renderHeader(locale, route) {
     const tool = localizedTools(locale).find((item) => currentPath === '/tools/' + item.urlSlug);
     if (tool) {
       const translated = localizedTools(target).find((item) => item.slug === tool.slug);
-      if (!getContent(target).tools?.[tool.slug]) return lp(target, '/tools');
+      if (!getLocaleContent(target).toolTitles?.[tool.slug]) return lp(target, '/tools');
       return translated ? lp(target, '/tools/' + translated.urlSlug) : lp(target, '/tools');
     }
     const blog = localizedBlog(locale).find((item) => currentPath === '/blog/' + item.urlSlug || currentPath === '/' + item.urlSlug);
     if (blog) {
       const translated = localizedBlog(target).find((item) => item.slug === blog.slug);
-      if (!getContent(target).blog?.[blog.slug] || !translated) return lp(target, '/blog');
+      const targetContent = getLocaleContent(target);\n      if (!targetContent.blogTitles?.[blog.slug] || !Array.isArray(targetContent.blogBody?.sections) || !translated) return lp(target, '/blog');
       return lp(target, (ROOT_LEVEL_BLOG_SLUGS.has(blog.slug) ? '/' : '/blog/') + translated.urlSlug);
     }
     const page = localizedPages(locale).find((item) => currentPath === '/' + item.urlSlug);
     if (page) {
       const translated = localizedPages(target).find((item) => item.slug === page.slug);
-      if (!getContent(target).pageBody?.[page.key] || !translated) return lp(target, '/');
+      if (!getLocaleContent(target).pageBody?.[page.key]?.intro && !getLocaleContent(target).pageBody?.[page.key]?.sections?.length) return lp(target, '/');\n      if (!translated) return lp(target, '/');
       return lp(target, '/' + translated.urlSlug);
     }
     return lp(target, '/');
