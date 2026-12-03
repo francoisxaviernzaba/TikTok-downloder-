@@ -26,14 +26,28 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check generator JavaScript syntax
-        shell: bash
-        run: |
-          set -euo pipefail
-          find tiktmeta/generator -maxdepth 1 -type f -name '*.mjs' -print0 | while IFS= read -r -d '' file; do
-            echo "Checking $file"
-            node --check "$file"
-          done
+      - name: Syntax check assets.mjs
+        run: node --check tiktmeta/generator/assets.mjs
+      - name: Syntax check build.mjs
+        run: node --check tiktmeta/generator/build.mjs
+      - name: Syntax check content.mjs
+        run: node --check tiktmeta/generator/content.mjs
+      - name: Syntax check data.mjs
+        run: node --check tiktmeta/generator/data.mjs
+      - name: Syntax check header.mjs
+        run: node --check tiktmeta/generator/header.mjs
+      - name: Syntax check i18n.mjs
+        run: node --check tiktmeta/generator/i18n.mjs
+      - name: Syntax check icons.mjs
+        run: node --check tiktmeta/generator/icons.mjs
+      - name: Syntax check ping-sitemaps.mjs
+        run: node --check tiktmeta/generator/ping-sitemaps.mjs
+      - name: Syntax check serve.mjs
+        run: node --check tiktmeta/generator/serve.mjs
+      - name: Syntax check server.mjs
+        run: node --check tiktmeta/generator/server.mjs
+      - name: Syntax check templates.mjs
+        run: node --check tiktmeta/generator/templates.mjs
       - name: Validate locale JSON files
         shell: bash
         run: |
