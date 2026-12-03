@@ -98,7 +98,17 @@ export function renderHeader(locale, route) {
     if (blog) {
       const translated = localizedBlog(target).find((item) => item.slug === blog.slug);
       const targetContent = getLocaleContent(target);
-      if (!targetContent.blogTitles?.[blog.slug] || !Array.isArray(targetContent.blogBody?.sections) || !translated) return lp(target, '/blog');
+      const rootAlternative = ROOT_LEVEL_BLOG_SLUGS.has(blog.slug);
+      const localizedAlternative = targetContent.blog?.[blog.slug];
+      const hasAlternativeCopy = localizedAlternative &&
+        typeof localizedAlternative.intro === 'string' &&
+        localizedAlternative.intro.trim().length >= 40 &&
+        Array.isArray(localizedAlternative.sections) &&
+        localizedAlternative.sections.length > 0;
+      const hasBlogCopy = targetContent.blogTitles?.[blog.slug] &&
+        Array.isArray(targetContent.blogBody?.sections) &&
+        targetContent.blogBody.sections.length > 0;
+      if (!(rootAlternative ? hasAlternativeCopy : hasBlogCopy) || !translated) return lp(target, '/blog');
       return lp(target, (ROOT_LEVEL_BLOG_SLUGS.has(blog.slug) ? '/' : '/blog/') + translated.urlSlug);
     }
     const page = localizedPages(locale).find((item) => currentPath === '/' + item.urlSlug);
