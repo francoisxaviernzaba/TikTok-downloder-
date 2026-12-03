@@ -143,7 +143,7 @@ function footer(locale) {
         ${cols}
       </div>
       <div class="wrap footer-bottom">
-        <p class="fineprint">© 2026 ${SITE}. ${ui.common.rights}</p>
+        <p class="fineprint">© ${new Date().getFullYear()} ${SITE}. ${ui.common.rights}</p>
         <p class="fineprint">${ui.common.freeForever}</p>
         <p class="fineprint">${ui.common.madeWith} ❤️ in the Dominican Republic</p>
       </div>
