@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TOOLS, BLOG, PAGES, TOOL_CATEGORIES, BLOG_CATEGORIES, COUNTS, ROOT_LEVEL_BLOG_SLUGS } from './data.mjs';
 import { LOCALES, DEFAULT_LOCALE, lp, RTL } from './i18n.mjs';
-import { getContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
+import { getContent, getLocaleContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import * as T from './templates.mjs';
 import { CSS, MAIN_JS, DL_JS, LOGO, OG, HERO, JPG_B64, MIN_CSS, MIN_MAIN_JS, MIN_DL_JS } from './assets.mjs';
 
@@ -246,20 +246,24 @@ async function writeRobotsAndSitemaps(locales) {
     blog.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
-  // Pages: only indexed pages (about/contact/faq) go in the sitemap, English only.
-  // Legal pages (index: false) are generated on disk but noindexed and excluded from sitemap.
-  // Localized duplicates of about/contact/faq are excluded (keep English only).
-  const enPages = PAGES.filter((pg) => pg.index);
-  for (const pg of enPages) {
+  // Include indexable informational pages only in locales with substantive
+  // page-specific copy. Legal pages (index:false) remain outside the sitemap.
+  const indexedPages = PAGES.filter((pg) => pg.index);
+  for (const pg of indexedPages) {
     const slugMap = pagesMap.get(pg.slug) || new Map();
     const makeUrl = (lc) => {
-      // Only English gets an entry; localized duplicates are not sitemapped.
-      if (lc !== DEFAULT_LOCALE) return null;
+      const localized = getLocaleContent(lc);
+      const body = localized.pageBody?.[pg.slug];
+      const hasFaqCopy = pg.slug === 'faq' &&
+        Array.isArray(localized.faqPage) && localized.faqPage.length > 0;
+      const hasPageCopy = typeof body?.intro === 'string' &&
+        body.intro.trim().length >= 40 &&
+        Array.isArray(body.sections) && body.sections.length > 0;
+      if (!hasPageCopy && !hasFaqCopy) return null;
       const s = slugMap.get(lc) || pg.slug;
       return url(`/${s}`, lc);
     };
-    const entry = makeUrl(DEFAULT_LOCALE);
-    if (entry) pages.push(...buildCanonicalEntries(makeUrl, locales));
+    pages.push(...buildCanonicalEntries(makeUrl, locales));
   }
 
   // 301 redirects: old English-slug/category URL -> new localized flat-slug URL
