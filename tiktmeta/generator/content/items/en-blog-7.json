@@ -1,0 +1,129 @@
+{
+  "tools": {},
+  "blog": {
+    "how-to-upload-tiktok-in-1080p": {
+      "h1": "How to Upload TikTok in 1080p",
+      "intro": "TikTok plays and streams in HD (1080p), but your upload can look soft if you skip the right export and upload settings. This guide shows the exact export settings and in-app toggles to get the sharpest 1080p result on TikTok, whether you're posting from iPhone, Android, or desktop.",
+      "sections": [
+        {
+          "h": "Export at 1080 × 1920",
+          "p": "Render your video in MP4 (H.264 codec) at 1080 × 1920 pixels, the 9:16 vertical aspect ratio TikTok uses. Shoot or edit in 4K if you need cropping room, but export at 1080p — TikTok re-encodes uploads to HD anyway, so a native 1080p export avoids an extra compression pass and keeps file sizes smaller for faster uploads."
+        },
+        {
+          "h": "Frame rate and bitrate",
+          "p": "Use 30 fps or 60 fps. Use 60 fps for smooth motion or slow motion, and match your footage's source frame rate. Aim for roughly 6–15 Mbps bitrate for 1080p30, higher for 1080p60. Extremely high bitrates don't help because TikTok compresses on ingestion; they only make your upload take longer."
+        },
+        {
+          "h": "Turn on high-quality uploads",
+          "p": "On the final posting screen, tap More options and toggle on Allow high-quality uploads (or Upload HD). On some app versions this setting also lives under Profile → Menu → Settings and privacy → Content preferences. Without this toggle, TikTok may serve a compressed, lower-bitrate stream of your video."
+        },
+        {
+          "h": "Turn off Data Saver",
+          "p": "Data Saver reduces video quality both for uploads and playback. Disable it in TikTok Settings and privacy before posting, and upload over a stable Wi-Fi connection (at least 10 Mbps) rather than cellular."
+        },
+        {
+          "h": "Allow processing time",
+          "p": "A newly posted video can look blurry right after posting while TikTok's servers finish processing. Give it a few minutes before judging quality, and check from a different device if you're unsure."
+        }
+      ],
+      "faqs": [
+        ["Does TikTok accept 1920×1080?", "Yes. TikTok's native resolution is 1080 × 1920 (vertical 1080p, 9:16). Export in that size for the cleanest result."],
+        ["Will 4K upload look better than 1080p?", "Usually no. TikTok compresses uploads to HD, so a 4K upload gets downscaled anyway. Export at 1080p to avoid an extra compression generation."],
+        ["Why does my 1080p video look blurry after posting?", "Most likely Data Saver is on, high-quality uploads is off, or TikTok is still processing the video. Turn both settings off, use Wi-Fi, and wait a few minutes after posting."]
+      ]
+    },
+    "1080p-vs-4k-tiktok": {
+      "h1": "1080p vs 4K for TikTok: Which Should You Upload?",
+      "intro": "TikTok natively plays in 1080p, not 4K. This guide breaks down when to shoot in 4K, when to export at 1080p, and why uploading 4K rarely improves what your audience actually sees.",
+      "sections": [
+        {
+          "h": "TikTok's native resolution is 1080p",
+          "p": "TikTok streams and plays back at 1080 × 1920 pixels. Even if you upload a 4K file, TikTok re-encodes and compresses it to HD for playback. Your viewers on phones see 1080p at most, so the extra 4K detail is discarded before anyone watches."
+        },
+        {
+          "h": "When to record in 4K",
+          "p": "Record in 4K (2160 × 3840) if you plan to zoom, crop, reframe, or stabilize in editing without losing sharpness. The extra resolution gives you flexibility in post, not better playback quality on TikTok."
+        },
+        {
+          "h": "When to export at 1080p",
+          "p": "Export at 1080 × 1920 (9:16) for almost all TikTok posts. It matches TikTok's playback resolution, uploads faster, uses less storage and battery, and avoids a double compression pass (4K source → TikTok's HD re-encode)."
+        },
+        {
+          "h": "The downscaling trick",
+          "p": "Some creators export at 1080p after editing a 4K timeline. Downscaling 4K footage to 1080p with strong encoding settings (H.264, 8–15 Mbps) can preserve more sharpness than shooting natively in 1080p, because you start with more detail. But you still must export the final file at 1080p — don't upload the 4K master."
+        },
+        {
+          "h": "Verdict",
+          "p": "Shoot in 4K for editing flexibility, export at 1080p for TikTok. Uploading 4K directly wastes storage, upload time, and bandwidth with no visible payoff for your viewers."
+        }
+      ],
+      "faqs": [
+        ["Is TikTok HD or 4K?", "TikTok is HD (1080p). It does not play back in 4K."],
+        ["Should I upload 4K or 1080 to TikTok?", "Upload 1080p. Record in 4K only if you need cropping or stabilization room in editing, then downscale to 1080p before posting."],
+        ["Does upscaling to 4K bypass TikTok compression?", "No. Upscaling adds no real detail, and TikTok still compresses to 1080p for playback."]
+      ]
+    },
+    "fix-blurry-tiktok-videos": {
+      "h1": "How to Fix Blurry TikTok Videos",
+      "intro": "If your TikToks look soft, grainy, or blocky after uploading, the cause is usually one of a handful of settings — not your phone. This guide covers filming, editing, export, and upload fixes so your videos stay sharp from camera to feed.",
+      "sections": [
+        {
+          "h": "Clean the lens and use good lighting",
+          "p": "Smudges and fingerprints on the lens cause haze that looks like compression blur. Wipe the lens with a microfiber cloth before filming, and shoot near a window or with a ring light. Bright, even lighting reduces grain and lets the encoder allocate bits to detail instead of noise."
+        },
+        {
+          "h": "Use the rear camera and disable HDR",
+          "p": "Film on your phone's rear camera, which has a better sensor than the selfie camera. Some creators also disable HDR before filming to avoid color shifts and highlight clipping that can look like quality loss after TikTok's compression."
+        },
+        {
+          "h": "Export at 1080 × 1920, H.264 MP4",
+          "p": "Set your project and export to 1080 × 1920 (9:16 vertical), MP4 container, H.264 codec, 30 or 60 fps, 8–15 Mbps bitrate. Mismatched project and export settings force an unnecessary conversion that softens the image."
+        },
+        {
+          "h": "Turn off Data Saver and enable high-quality uploads",
+          "p": "In TikTok Settings and privacy, turn off Data Saver. On the posting screen, tap More options and toggle on Allow high-quality uploads. Upload over Wi-Fi, not cellular, and give TikTok a few minutes to finish processing after you post."
+        },
+        {
+          "h": "Don't over-edit",
+          "p": "Heavy filters, strong sharpening, and repeated re-exports degrade quality before you even upload. Apply light adjustments and export once from your editing app."
+        }
+      ],
+      "faqs": [
+        ["Why is my TikTok video not HD?", "Common causes: Data Saver is on, high-quality uploads is off, you exported below 1080p, or TikTok is still processing the video after posting."],
+        ["How to fix blurry TikToks?", "Wipe your lens, film in good light on the rear camera, export at 1080 × 1920 H.264 MP4, disable Data Saver, enable high-quality uploads, and post over Wi-Fi."],
+        ["Does TikTok compress all videos?", "Yes. TikTok re-encodes every upload. Starting from a clean 1080p export minimizes visible quality loss."]
+      ]
+    },
+    "tiktok-upload-quality-settings": {
+      "h1": "TikTok Upload Quality Settings Checklist",
+      "intro": "A step-by-step checklist for the in-app and export settings that determine whether your TikTok upload looks crisp or compressed. Follow these before every post to keep quality at TikTok's 1080p ceiling.",
+      "sections": [
+        {
+          "h": "Before you export (editing app)",
+          "p": "Set resolution to 1080 × 1920 (9:16 vertical). Set frame rate to 30 fps or 60 fps, matching your source. Set bitrate to roughly 6–15 Mbps for 1080p30. Export once as MP4 (H.264). Don't re-export the same file multiple times."
+        },
+        {
+          "h": "TikTok app settings",
+          "p": "Go to Profile → Menu → Settings and privacy. Turn off Data Saver so uploads and playback aren't restricted. If your app version has Content preferences, check there too."
+        },
+        {
+          "h": "On the posting screen",
+          "p": "Tap +, select your edited video, tap Next until you reach the final posting screen. Tap More options and toggle on Allow high-quality uploads (or Upload HD). Post over a stable Wi-Fi connection."
+        },
+        {
+          "h": "After you post",
+          "p": "Wait a few minutes for TikTok's servers to finish processing before judging quality. Check from another device if the video still looks soft — sometimes the first stream served is a lower-bitrate preview while processing finishes."
+        },
+        {
+          "h": "Quick reference",
+          "p": "Resolution: 1080 × 1920 · Aspect: 9:16 · Format: MP4 · Codec: H.264 · Frame rate: 30 or 60 fps · Bitrate: 6–15 Mbps · Connection: Wi-Fi · In-app toggle: Allow high-quality uploads on, Data Saver off."
+        }
+      ],
+      "faqs": [
+        ["How do I change my upload quality on TikTok?", "Turn off Data Saver in Settings and privacy, then on the posting screen tap More options and enable Allow high-quality uploads. Post over Wi-Fi."],
+        ["How to set TikTok resolution?", "TikTok plays at 1080 × 1920. Set your editing app's export resolution to 1080 × 1920 before uploading; TikTok does not let you choose a playback resolution in-app."],
+        ["Does TikTok Studio support 1080p?", "Yes. TikTok Studio supports 1080p and higher resolutions for uploads, but playback is still capped at 1080p for viewers."]
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Copy to .dev.vars for local Wrangler development. Never commit .dev.vars.
+TIKLIVE_API_KEY=replace_with_your_rotated_provider_key
+CORS_ORIGINS=http://localhost:5000,https://tiktmeta.com
