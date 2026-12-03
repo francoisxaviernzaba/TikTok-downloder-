@@ -6,10 +6,9 @@ The site is **live now** in this workspace at:
 https://w5000-1075aa0c617440159a85e69d5441b18a.cloud-agent.kiloapps.ai/
 ```
 
-The downloader is fully functional: paste a public TikTok link and it returns
-clean (no-watermark) HD/SD MP4 links, or MP3 audio, fetched live from the
-TikLive API. Media is downloaded directly from TikTok's CDN — never proxied
-through Cloudflare.
+The frontend is generated as a static site. Verify every downloader endpoint
+against the current TikLive account and production Worker before launch; do not
+advertise formats or actions until their upstream support has been tested.
 
 ## How it is wired
 
@@ -19,8 +18,8 @@ through Cloudflare.
 - **Live sandbox server** (`generator/server.mjs`): serves the static build and
   implements `/api/*` by calling `https://api.tikliveapi.com` with the
   `X-Api-Key` header. Start with `PORT=5000 node generator/server.mjs`.
-- **Cloudflare Worker backend** (`backend/`): same endpoints, for production.
-  Key is in `wrangler.toml` `[vars] TIKLIVE_API_KEY`.
+- **Cloudflare Worker backend** (`backend/`): production API. The TikLive key
+  must be stored as a Worker secret, never in source control.
 
 ## Endpoints (all POST JSON `{ "url": "<tiktok url>" }`)
 
@@ -43,7 +42,9 @@ npx wrangler secret put TIKLIVE_API_KEY   # paste the key; removes need for the 
 npx wrangler deploy
 
 # Frontend (Pages) — build output is ../frontend
-cd ../generator && node build.mjs --all
+cd ../generator && npm install --no-audit --no-fund
+npm run build
+npm run build:css
 npx wrangler pages deploy ../frontend --project-name=tiktmeta
 ```
 
@@ -55,5 +56,11 @@ project (or add a `_redirects`/Pages Function mapping `/api/*` to the Worker).
 - Each successful upstream request costs 1 TikLive credit; standard limit is
   200 req/min per key. Responses are cached 5 min when a KV `CACHE` binding exists.
 - Only public TikTok posts are supported. Private/deleted content returns an error.
-- The TikLive key is committed in `wrangler.toml` for convenience; rotate it and
-  move it to a Worker secret before any public production use.
+- Rotate the previously exposed TikLive key immediately. A key removed from the
+  current files can remain visible in Git history. Add the replacement with
+  `npx wrangler secret put TIKLIVE_API_KEY` from the backend directory.
+- Confirm the `API_RATE_LIMITER` Durable Object/namespace binding and its ID in
+  your Cloudflare account, and set production `CORS_ORIGINS` to the exact site
+  origins before deployment.
+- The generator build compiles Tailwind locally; production pages do not load
+  the Tailwind CDN at runtime.
