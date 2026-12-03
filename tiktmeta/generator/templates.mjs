@@ -176,6 +176,14 @@ const TOOL_KIND = {
 };
 function toolKind(slug) { return TOOL_KIND[slug] || 'video'; }
 
+// These advertised tools are not implemented by the current provider/API.
+// Keep their explanatory pages available to visitors, but do not present a
+// non-working form or let thin feature claims enter Google's index.
+const UNSUPPORTED_TOOL_SLUGS = new Set([
+  'tiktok-to-gif', 'tiktok-story-downloader', 'tiktok-playlist-downloader',
+  'tiktok-transcript-generator',
+]);
+
 // Given a route in the default (English) locale, return the equivalent route
 // for the target locale (e.g. /tools/tiktok-downloader → /es/tools/descargar-tiktok).
 // Falls back to the locale root when no equivalent exists.
@@ -334,6 +342,7 @@ export function toolPage(locale, tool) {
   const steps = item?.steps || copy.steps;
   const faqs = item?.faqs || c.toolFaq.map((f) => [fill(f[0], { t: tool.title }), f[1]]);
   const sections = item?.sections || [];
+  const unsupported = UNSUPPORTED_TOOL_SLUGS.has(tool.slug);
 
   // Locale-aware canonical URL for this tool page (used by SoftwareApplication + breadcrumbs).
   const canonicalUrl = DOMAIN + lp(locale, '/tools/' + tool.urlSlug);
@@ -383,7 +392,7 @@ export function toolPage(locale, tool) {
   <section class="hero tool-hero">
     <h1>${esc(h1)}</h1>
     <p>${esc(intro)}</p>
-    ${form(locale, toolKind(tool.slug))}
+    ${unsupported ? `<p class="card muted">This feature is not available yet. We have disabled the downloader until a reliable implementation is ready.</p>` : form(locale, toolKind(tool.slug))}
     ${featStrip ? `<div class="feature-strip">${featStrip}</div>` : ''}
   </section>
   <section class="section"><h2>${ui.steps.title}</h2><div class="grid grid-3">
@@ -406,7 +415,7 @@ export function toolPage(locale, tool) {
   </section>
   ${relatedPagesHtml(tool.slug, 'tool', locale, ui)}
   <section class="section"><div class="card cta"><h2 style="margin-top:0">${esc(ui.cta.title)}</h2><p class="muted">${esc(ui.cta.text)}</p><p><a class="dl-btn" href="#dl">${esc(ui.common.getStarted)}</a></p></div></section>`;
-  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body });
+  return shell({ title: tool.title, description: intro, locale, makeUrl: (lc) => { const c = getContent(lc); const s = (c.toolSlugs || {})[tool.slug] || SHORT_SLUGS[tool.slug] || tool.slug; return lp(lc, '/tools/' + s); }, jsonLd: ld, body, noindex: unsupported });
 }
 
 // ---- alternative pages (root-level, standalone pages like SSSTik's competitor alternatives) ----
