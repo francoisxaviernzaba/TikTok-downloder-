@@ -1,0 +1,54 @@
+name: TiktMeta generator checks
+
+on:
+  pull_request:
+    paths:
+      - "tiktmeta/generator/**"
+      - ".github/workflows/tiktmeta-check.yml"
+  push:
+    branches:
+      - main
+      - fix/tiktmeta-security-seo
+    paths:
+      - "tiktmeta/generator/**"
+      - ".github/workflows/tiktmeta-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check generator JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          find tiktmeta/generator -maxdepth 1 -type f -name '*.mjs' -print0 | while IFS= read -r -d '' file; do
+            node --check "$file"
+          done
+      - name: Validate locale JSON files
+        shell: bash
+        run: |
+          set -euo pipefail
+          find tiktmeta/generator/content -maxdepth 1 -type f -name '*.json' -print0 | while IFS= read -r -d '' file; do
+            node -e "JSON.parse(require('node:fs').readFileSync(process.argv[1], 'utf8'))" "$file"
+          done
+      - name: Build all TiktMeta locales
+        run: node tiktmeta/generator/build.mjs --all
+      - name: Verify generated sitemap and headers
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s tiktmeta/frontend/sitemap.xml
+          test -s tiktmeta/frontend/robots.txt
+          test -s tiktmeta/frontend/_headers
+          test -s tiktmeta/frontend/_redirects
+          grep -q '<urlset' tiktmeta/frontend/sitemap.xml
+          grep -q 'max-age=86400' tiktmeta/frontend/_headers
