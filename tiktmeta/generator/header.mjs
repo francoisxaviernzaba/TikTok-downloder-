@@ -3,10 +3,11 @@
 // Requires Tailwind CDN script in <head> (added in templates.mjs head()).
 
 import { LOCALES, DEFAULT_LOCALE, lp } from './i18n.mjs';
-import { getContent, localizedPages } from './content.mjs';
+import { getContent, localizedTools, localizedBlog, localizedPages } from './content.mjs';
 import { icon } from './icons.mjs';
 
 const SITE = 'TiktMeta';
+const ROOT_LEVEL_BLOG_SLUGS = new Set(['alternative-for-snaptik','alternative-for-tiksnap','alternative-for-savefrom','alternative-for-ssstik','alternative-for-tikmate','alternative-for-trendsee']);
 const DOMAIN = (process.env.SITE_DOMAIN || 'https://tiktmeta.com').replace(/\/$/, '');
 
 const esc = (s) =>
@@ -80,8 +81,35 @@ export function renderHeader(locale, route) {
     return `<a href="${r.startsWith('/' + locale + '/') ? r : lp(locale, r)}" class="px-3 py-2 rounded-md text-sm font-medium text-gray-400 hover:text-white hover:bg-gray-800 transition-colors">${esc(label)}</a>`;
   }).join('\n        ');
 
+  const path = (() => { try { return new URL(route, DOMAIN).pathname.replace(/\\/$/, '') || '/'; } catch { return String(route || '/').replace(/\\/$/, '') || '/'; } })();
+  const localePrefix = locale === DEFAULT_LOCALE ? '' : '/' + locale;
+  const currentPath = localePrefix && path.startsWith(localePrefix + '/') ? path.slice(localePrefix.length) : path;
+  const routeForLocale = (target) => {
+    if (!currentPath || currentPath === '/') return lp(target, '/');
+    if (currentPath === '/tools') return lp(target, '/tools');
+    if (currentPath === '/blog') return lp(target, '/blog');
+    const tool = localizedTools(locale).find((item) => currentPath === '/tools/' + item.urlSlug);
+    if (tool) {
+      const translated = localizedTools(target).find((item) => item.slug === tool.slug);
+      if (!getContent(target).tools?.[tool.slug]) return lp(target, '/tools');
+      return translated ? lp(target, '/tools/' + translated.urlSlug) : lp(target, '/tools');
+    }
+    const blog = localizedBlog(locale).find((item) => currentPath === '/blog/' + item.urlSlug || currentPath === '/' + item.urlSlug);
+    if (blog) {
+      const translated = localizedBlog(target).find((item) => item.slug === blog.slug);
+      if (!getContent(target).blog?.[blog.slug] || !translated) return lp(target, '/blog');
+      return lp(target, (ROOT_LEVEL_BLOG_SLUGS.has(blog.slug) ? '/' : '/blog/') + translated.urlSlug);
+    }
+    const page = localizedPages(locale).find((item) => currentPath === '/' + item.urlSlug);
+    if (page) {
+      const translated = localizedPages(target).find((item) => item.slug === page.slug);
+      if (!getContent(target).pageBody?.[page.key] || !translated) return lp(target, '/');
+      return lp(target, '/' + translated.urlSlug);
+    }
+    return lp(target, '/');
+  };
   const langs = LOCALES.map((l) => {
-    const href = lp(l.code, '/' + (route === '/' ? '' : route.replace(/^\//, '')));
+    const href = routeForLocale(l.code);
     const isActive = l.code === locale;
     const codeLabel = l.code.toUpperCase();
     return `<a href="${href}" hreflang="${l.code}" data-tm-lang-item class="flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors ${isActive ? 'bg-gray-700 text-white border border-gray-500' : 'text-gray-400 hover:bg-gray-700 hover:text-white border border-transparent'}"><span class="text-gray-500 font-mono text-xs min-w-[24px]">${codeLabel}</span><span class="flex-1 min-w-0 truncate">${esc(l.label)}</span>${isActive ? '<span class="text-brand-500">✓</span>' : ''}</a>`;
