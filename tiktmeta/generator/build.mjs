@@ -94,7 +94,7 @@ async function writeAssets() {
 
 // RSS 2.0 feed of the latest blog posts.
 function buildFeed() {
-  const items = BLOG.slice(0, 20)
+  const buildDate = new Date().toUTCString();\n  const items = BLOG.slice(0, 20)
     .map((p) => {
       const link = url(`/blog/${p.slug}`, DEFAULT_LOCALE);
       return `    <item>
@@ -113,7 +113,7 @@ function buildFeed() {
     <link>${DOMAIN}/blog</link>
     <description>TikTok download guides, how-tos and answers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>${buildDate}</lastBuildDate>
 ${items}
   </channel>
 </rss>
