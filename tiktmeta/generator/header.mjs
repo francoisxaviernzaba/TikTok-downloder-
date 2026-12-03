@@ -81,7 +81,7 @@ export function renderHeader(locale, route) {
     return `<a href="${r.startsWith('/' + locale + '/') ? r : lp(locale, r)}" class="px-3 py-2 rounded-md text-sm font-medium text-gray-400 hover:text-white hover:bg-gray-800 transition-colors">${esc(label)}</a>`;
   }).join('\n        ');
 
-  const path = (() => { try { return new URL(route, DOMAIN).pathname.replace(/\\/$/, '') || '/'; } catch { return String(route || '/').replace(/\\/$/, '') || '/'; } })();
+  const path = (() => { try { return new URL(route, DOMAIN).pathname.replace(/\/$/, '') || '/'; } catch { return String(route || '/').replace(/\/$/, '') || '/'; } })();
   const localePrefix = locale === DEFAULT_LOCALE ? '' : '/' + locale;
   const currentPath = localePrefix && path.startsWith(localePrefix + '/') ? path.slice(localePrefix.length) : path;
   const routeForLocale = (target) => {
